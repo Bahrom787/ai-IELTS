@@ -165,7 +165,7 @@ export function ProfileForm({
           <Input
             id="pf-date"
             type="date"
-            min={today}
+            min={values.exam_date && values.exam_date < today ? undefined : today}
             value={values.exam_date}
             onChange={(e) => setValues((v) => ({ ...v, exam_date: e.target.value }))}
             className="h-10"

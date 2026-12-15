@@ -51,7 +51,8 @@ describe("highlight ranges", () => {
 
   it("trims whitespace and finds the sentence", () => {
     const text = "First one. The ice house was cold. Last!";
-    expect(trimRange(text, 10, 15)).toEqual({ start: 11, end: 15 });
+    expect(trimRange(text, 10, 15)).toEqual({ start: 11, end: 14 });
+    expect(text.slice(11, 14)).toBe("The");
     const at = text.indexOf("ice");
     expect(sentenceAround(text, at, at + 3)).toBe("The ice house was cold.");
     expect(wordCount("  ice   house ")).toBe(2);

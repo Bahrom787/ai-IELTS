@@ -23,6 +23,7 @@ export function SkillCatalog({
   tips,
   practiceLabel = "Практика",
   examLabel = "Экзамен",
+  renderActions,
 }: {
   kind: "listening" | "reading" | "speaking";
   title: string;
@@ -32,6 +33,8 @@ export function SkillCatalog({
   tips?: React.ReactNode;
   practiceLabel?: string;
   examLabel?: string;
+  /** Replaces the default "Практика" / "Экзамен" buttons of each card. */
+  renderActions?: (item: ContentSummary) => React.ReactNode;
 }) {
   const { user } = useAuth();
   const examType = user?.exam_type ?? "academic";
@@ -63,6 +66,9 @@ export function SkillCatalog({
                   icon={icon}
                   accent={accent}
                   actions={
+                    renderActions ? (
+                      renderActions(item)
+                    ) : (
                     <>
                       <Button asChild>
                         <Link href={`/${kind}/${item.id}?mode=practice`}>
@@ -75,6 +81,7 @@ export function SkillCatalog({
                         </Link>
                       </Button>
                     </>
+                    )
                   }
                 />
               ))}

@@ -122,7 +122,7 @@ export function PlanGenerator({ onCreated, onCancel, regenerate = false }: { onC
                 </div>
                 <div className="space-y-1.5">
                   <Label htmlFor="g-date">Дата экзамена</Label>
-                  <Input id="g-date" type="date" min={today} value={examDate} onChange={(e) => setExamDate(e.target.value)} className="h-10" />
+                  <Input id="g-date" type="date" min={examDate && examDate < today ? undefined : today} value={examDate} onChange={(e) => setExamDate(e.target.value)} className="h-10" />
                   <p className="text-xs text-muted-foreground">Необязательно, но с датой план точнее распределит нагрузку.</p>
                 </div>
               </div>

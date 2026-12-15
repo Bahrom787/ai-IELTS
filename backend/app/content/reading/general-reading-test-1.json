@@ -1,0 +1,189 @@
+{
+  "kind": "reading",
+  "slug": "general-reading-test-1",
+  "title": "General Training Reading Practice Test 1",
+  "module": "general",
+  "published": true,
+  "data": {
+    "description": "A complete IELTS General Training Reading test in three sections: advertisements for removal firms and information about a recycling centre; a staff handbook extract on annual leave and guidance on internal job applications; and a feature article about the return of the public drinking fountain.",
+    "difficulty": "medium",
+    "duration_minutes": 60,
+    "passages": [
+      {
+        "number": 1,
+        "title": "Section 1: Moving house in Hallowford",
+        "subtitle": "Read the five advertisements, A–E, and the information leaflet that follows.",
+        "paragraphs": [
+          {"label": "A", "text": "Swift & Steady Removals. A family business serving Hallowford and the surrounding villages since 1987. We specialise in local moves of up to 50 miles. Call us and we'll give you a free quote within 24 hours, with no need for a home visit. Packing boxes and tape are supplied free of charge with every booking. Please note that moves on Saturdays and Sundays are charged at an additional 20%."},
+          {"label": "B", "text": "Hallowford Van & Man. Moving a few pieces of furniture or the contents of a student room? Our single van with a friendly, experienced driver is the economical choice for smaller jobs. Just £45 per hour, including fuel; an extra helper can be added for £15 per hour. Unfortunately, we cannot move pianos or any single item weighing over 100 kg. Evening and weekend slots are available at no extra cost."},
+          {"label": "C", "text": "Carrow Storage Solutions. Need somewhere to keep your belongings between homes? Our clean, dry units range from the size of a large cupboard to that of a double garage. Access your unit 24 hours a day using your own personal entry code. There's no minimum contract: simply give us seven days' notice when you no longer need the space. Insurance cover for your goods can be added for a small monthly fee. Special offer: your first month is half price."},
+          {"label": "D", "text": "Northgate Movers. Whether you're moving across town or to another country, our trained teams handle everything. All moves are fully insured as standard. We also offer a specialist service for pianos, antiques and works of art. One of our surveyors will visit your home to assess the job before giving you a fixed price, so there will be no unexpected costs on the day. During the summer months, please book at least three weeks in advance."},
+          {"label": "E", "text": "GreenLift Removals. Hallowford's first removal company with a fully electric fleet. Instead of cardboard boxes, we deliver sturdy reusable crates a week before your move and collect them once you've unpacked. Have furniture you no longer want? We can take it to local charity shops on your behalf. Book through our website and receive a 10% discount."},
+          {"label": null, "text": "HALLOWFORD RECYCLING AND REUSE CENTRE: INFORMATION FOR RESIDENTS"},
+          {"label": null, "text": "Opening hours. The centre is open every day from 8 a.m. From April to September it closes at 8 p.m., and from October to March at 4 p.m. It is closed on 25 and 26 December and on 1 January."},
+          {"label": null, "text": "Who can use the centre. The centre is for Hallowford residents only, and staff may ask you to show proof of address, such as a council tax bill or a driving licence. If you wish to bring waste in a van or trailer, you will need a permit. Permits are free and can be requested online; each one allows up to twelve visits a year. Waste from businesses is not accepted at the centre under any circumstances. Traders should use the council's paid collection service, which operates from the Mill Road depot."},
+          {"label": null, "text": "What you can bring. We accept garden waste, glass, cardboard, metal, textiles and small electrical items. Water-based paint can be brought at any time, but oil-based paint is only accepted at our hazardous waste days, held on the first Sunday of every month. Asbestos is never accepted; please contact the council to arrange a specialist collection."},
+          {"label": null, "text": "Reuse shop. Items in good condition, such as furniture, toys and kitchen equipment, can be offered to the reuse shop near the entrance. Staff will decide whether an item is suitable for resale. Upholstered furniture can only be accepted if it still has its fire safety label. All money raised from sales goes to local charities. The shop is open from Thursday to Sunday, 10 a.m. to 3 p.m."},
+          {"label": null, "text": "Safety and busy times. For safety reasons, children must stay in vehicles at all times. Staff are happy to give advice on where items should go, but they are not permitted to lift items out of vehicles, so please bring someone to help you if necessary. The centre is busiest on Saturday and Sunday mornings, when queues of up to 45 minutes are common. Weekday afternoons are usually much quieter."}
+        ],
+        "question_groups": [
+          {
+            "type": "matching",
+            "instructions": "Look at the five advertisements, A–E. For which company is each statement true? Write the correct letter, A–E. NB You may use any letter more than once.",
+            "title": "Removal and storage companies",
+            "options": [
+              {"key": "A", "text": "Swift & Steady Removals"},
+              {"key": "B", "text": "Hallowford Van & Man"},
+              {"key": "C", "text": "Carrow Storage Solutions"},
+              {"key": "D", "text": "Northgate Movers"},
+              {"key": "E", "text": "GreenLift Removals"}
+            ],
+            "questions": [
+              {"number": 1, "text": "It will deliver unwanted furniture to charity shops.", "answer": ["E"], "explanation": "GreenLift: 'We can take it to local charity shops on your behalf.'"},
+              {"number": 2, "text": "It can transport a piano.", "answer": ["D"], "explanation": "Northgate offers 'a specialist service for pianos'; Van & Man 'cannot move pianos'."},
+              {"number": 3, "text": "It charges more for moves at weekends.", "answer": ["A"], "explanation": "Swift & Steady: weekend moves 'are charged at an additional 20%'; Van & Man has weekend slots 'at no extra cost'."},
+              {"number": 4, "text": "Customers can stop using its service by giving one week's notice.", "answer": ["C"], "explanation": "Carrow Storage: 'simply give us seven days' notice when you no longer need the space'."},
+              {"number": 5, "text": "Its price depends on how long the job takes.", "answer": ["B"], "explanation": "Van & Man charges '£45 per hour'."},
+              {"number": 6, "text": "It lends containers which it collects after the move.", "answer": ["E"], "explanation": "GreenLift delivers 'reusable crates a week before your move and collect[s] them once you've unpacked'; Swift & Steady's boxes are supplied, not lent."},
+              {"number": 7, "text": "It gives customers a price without visiting their home.", "answer": ["A"], "explanation": "Swift & Steady gives a quote within 24 hours 'with no need for a home visit'; Northgate sends a surveyor."}
+            ]
+          },
+          {
+            "type": "true_false_not_given",
+            "instructions": "Read the information about the recycling and reuse centre. Do the following statements agree with the information given? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+            "title": "Hallowford Recycling and Reuse Centre",
+            "questions": [
+              {"number": 8, "text": "The centre opens at the same time throughout the year.", "answer": ["TRUE"], "explanation": "'The centre is open every day from 8 a.m.'; only the closing time changes with the season."},
+              {"number": 9, "text": "Residents must pay for a permit to bring waste in a trailer.", "answer": ["FALSE"], "explanation": "A permit is needed for a van or trailer, but 'Permits are free'."},
+              {"number": 10, "text": "The Mill Road depot is open at weekends.", "answer": ["NOT GIVEN"], "explanation": "The leaflet says traders' paid service operates from the Mill Road depot but gives no opening days for it."},
+              {"number": 11, "text": "Oil-based paint can be taken to the centre on certain days.", "answer": ["TRUE"], "explanation": "Oil-based paint 'is only accepted at our hazardous waste days, held on the first Sunday of every month'."},
+              {"number": 12, "text": "Prices in the reuse shop are lower than in other second-hand shops in Hallowford.", "answer": ["NOT GIVEN"], "explanation": "The leaflet says money goes to local charities but makes no comparison of prices with other shops."},
+              {"number": 13, "text": "Staff will help residents to unload heavy items.", "answer": ["FALSE"], "explanation": "Staff 'are not permitted to lift items out of vehicles'."},
+              {"number": 14, "text": "Residents are likely to have a shorter wait on weekday afternoons.", "answer": ["TRUE"], "explanation": "Weekend mornings have queues of up to 45 minutes, but 'weekday afternoons are usually much quieter'."}
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Section 2: Working at Halden & Pryce",
+        "subtitle": "Read the extract from a staff handbook and the guidance for staff that follows.",
+        "paragraphs": [
+          {"label": null, "text": "HALDEN & PRYCE STAFF HANDBOOK, SECTION 4: ANNUAL LEAVE"},
+          {"label": null, "text": "Entitlement. All full-time employees are entitled to 25 days of paid annual leave per year, in addition to public holidays. Part-time staff receive an amount calculated in proportion to the hours they work. The leave year runs from 1 April to 31 March."},
+          {"label": null, "text": "Making a request. All requests must be submitted through StaffPoint, the company's online HR system, and approved by your line manager before you make any travel arrangements. If you are requesting more than five consecutive working days, you must do so at least four weeks in advance. For shorter periods, one week's notice is normally sufficient. To ensure that every department can continue to operate, no more than two members of the same team may be on leave at the same time. Please also note that leave for warehouse staff will not normally be approved during the first two weeks of December, when the annual stock-taking takes place."},
+          {"label": null, "text": "Carrying leave over. We encourage all staff to take their full entitlement within the leave year. However, up to five unused days may be carried over into the following year, provided they are taken by 30 June. Any further unused days will be lost. The only exception is where an employee has been unable to take their leave because of long-term sickness or parental leave; in such cases, HR will agree a suitable arrangement with the individual."},
+          {"label": null, "text": "Buying additional leave. Staff who have completed their probationary period may buy up to five extra days of leave per year. The cost is deducted from salary in equal monthly amounts. Applications can only be made in March, for the leave year starting the following month."},
+          {"label": null, "text": "Illness during annual leave. If you become ill while on annual leave, you may reclaim the days affected and treat them as sick leave instead, as long as you can provide a medical certificate covering the whole period. You should contact your line manager as soon as possible to let them know."},
+          {"label": null, "text": "APPLYING FOR AN INTERNAL VACANCY: GUIDANCE FOR STAFF"},
+          {"label": "A", "text": "Although there is no requirement to do so, we strongly recommend that you speak to your line manager before submitting an application for another role within the company. Most managers are supportive of staff who want to develop their careers, and a conversation at an early stage avoids any awkwardness if the recruiting manager contacts them for a reference. Your manager may also be able to suggest ways of strengthening your application."},
+          {"label": "B", "text": "Every vacancy advertised on the staff intranet comes with a job description and a person specification. Read both documents carefully. The person specification divides the skills and experience required into two groups: essential and desirable. Candidates who do not meet all the essential criteria are unlikely to be shortlisted, so make sure your application clearly shows how you meet each of them."},
+          {"label": "C", "text": "The most important part of your application is the supporting statement. A common mistake is simply to list the duties of your current job. Instead, choose specific examples from your work that demonstrate the qualities the role demands. For each example, briefly describe the situation, explain what you personally did, and say what the outcome was. Where possible, include figures: for instance, how much time or money a change you introduced has saved."},
+          {"label": "D", "text": "Closing dates are strictly applied, and applications received after the deadline will not be considered, whatever the reason. The online system closes automatically at midnight on the closing date. Because it can occasionally run slowly when many people are using it, we advise you to submit your application at least a day early. You can save a draft at any stage and return to it later."},
+          {"label": "E", "text": "Internal candidates are assessed in exactly the same way as external applicants. They answer the same interview questions, complete the same tasks and are scored against the same criteria. Do not assume that members of the interview panel know about your achievements just because you work for the company; even if they do, they can only take into account what you tell them on the day."},
+          {"label": "F", "text": "Whatever the result of your application, you are entitled to ask the recruiting manager for feedback, and we encourage you to do so within two weeks of being informed of the decision. Many staff find this extremely useful. Your line manager can then help you to include any areas for improvement in your personal development plan, so that you are better prepared for future opportunities."}
+        ],
+        "question_groups": [
+          {
+            "type": "gap_fill",
+            "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the staff handbook extract for each answer.",
+            "title": "Annual leave",
+            "word_limit": 2,
+            "questions": [
+              {"number": 15, "text": "The leave year begins on ____.", "answer": ["1 April", "1st April", "April 1", "April 1st"], "explanation": "'The leave year runs from 1 April to 31 March.'"},
+              {"number": 16, "text": "Staff who want more than five consecutive working days off must apply at least ____ in advance.", "answer": ["four weeks", "4 weeks"], "explanation": "For more than five consecutive working days 'you must do so at least four weeks in advance'."},
+              {"number": 17, "text": "Warehouse staff are unlikely to be given leave in early December because of the annual ____.", "answer": ["stock-taking", "stocktaking", "stock taking"], "explanation": "Leave is not normally approved in the first two weeks of December 'when the annual stock-taking takes place'."},
+              {"number": 18, "text": "Days carried over into the next leave year must be used by ____.", "answer": ["30 June", "30th June", "June 30", "June 30th"], "explanation": "Up to five days may be carried over 'provided they are taken by 30 June'."},
+              {"number": 19, "text": "Applications to buy extra days of leave are only accepted in ____.", "answer": ["March"], "explanation": "'Applications can only be made in March.'"}
+            ]
+          },
+          {
+            "type": "multiple_choice",
+            "instructions": "Choose the correct letter, A, B, C or D.",
+            "title": null,
+            "questions": [
+              {"number": 20, "text": "What can an employee who falls ill during annual leave do?", "options": [{"key": "A", "text": "add the same number of days to the end of their holiday"}, {"key": "B", "text": "count the days as sick leave if they have a medical certificate"}, {"key": "C", "text": "receive extra pay for the days they were ill"}, {"key": "D", "text": "carry the days over to the next year automatically"}], "answer": ["B"], "explanation": "They 'may reclaim the days affected and treat them as sick leave instead, as long as you can provide a medical certificate'."},
+              {"number": 21, "text": "Which employees may keep more than five unused days of leave?", "options": [{"key": "A", "text": "those who have worked for the company for many years"}, {"key": "B", "text": "those who could not take leave because of long-term illness"}, {"key": "C", "text": "those who have bought additional days"}, {"key": "D", "text": "those who work part-time"}], "answer": ["B"], "explanation": "Further days are lost, except 'where an employee has been unable to take their leave because of long-term sickness or parental leave'."}
+            ]
+          },
+          {
+            "type": "matching",
+            "instructions": "The guidance on internal vacancies has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix.",
+            "title": "List of headings",
+            "options": [
+              {"key": "i", "text": "Learning from the outcome"},
+              {"key": "ii", "text": "How to negotiate pay in a new role"},
+              {"key": "iii", "text": "Keeping your current manager informed"},
+              {"key": "iv", "text": "Why timing matters"},
+              {"key": "v", "text": "Using evidence from your own experience"},
+              {"key": "vi", "text": "Training for those new to the company"},
+              {"key": "vii", "text": "No special treatment at interview"},
+              {"key": "viii", "text": "Understanding what the role requires"},
+              {"key": "ix", "text": "Asking people outside the company for references"}
+            ],
+            "questions": [
+              {"number": 22, "text": "Paragraph A", "answer": ["iii"], "explanation": "The paragraph recommends speaking 'to your line manager before submitting an application'."},
+              {"number": 23, "text": "Paragraph B", "answer": ["viii"], "explanation": "It explains the job description and the essential and desirable criteria of the person specification."},
+              {"number": 24, "text": "Paragraph C", "answer": ["v"], "explanation": "It advises choosing 'specific examples from your work' rather than listing duties."},
+              {"number": 25, "text": "Paragraph D", "answer": ["iv"], "explanation": "It deals with strict closing dates and advises submitting 'at least a day early'."},
+              {"number": 26, "text": "Paragraph E", "answer": ["vii"], "explanation": "'Internal candidates are assessed in exactly the same way as external applicants.'"},
+              {"number": 27, "text": "Paragraph F", "answer": ["i"], "explanation": "It is about asking for feedback 'whatever the result' and using it for future development."}
+            ]
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Section 3: The quiet return of the drinking fountain",
+        "subtitle": "A journalist considers why a Victorian invention is enjoying a second life",
+        "paragraphs": [
+          {"label": null, "text": "Walk through almost any British town centre and you may come across one: a weathered stone structure, often decorated with carved animals or a dedication to some long-forgotten local figure, that no longer serves any obvious purpose. These are the remains of a public health movement which, in the second half of the nineteenth century, made the free drinking fountain one of the most familiar pieces of street furniture in the country. Most have been dry for decades. Yet in the past few years something unexpected has happened: the drinking fountain has started to make a comeback."},
+          {"label": null, "text": "The original fountains were a response to a genuine crisis. In rapidly growing industrial cities, clean water was hard to come by. Water from wells and rivers was frequently contaminated, and outbreaks of cholera were blamed, eventually correctly, on polluted supplies. For many working people, the safest drink available was beer, and the reformers who campaigned for public fountains were often motivated as much by concern about drunkenness as by concern about disease. Their fountains were deliberately grand. Paid for by charitable donations and wealthy benefactors, they were designed to be admired, and to make a moral point: that clean water was something to which everyone was entitled."},
+          {"label": null, "text": "Over the following century, however, the fountains gradually lost their purpose. As piped water reached almost every home, few people needed to drink in the street. Maintenance was expensive, and local councils, facing other pressures, allowed many fountains to fall into disrepair or switched them off altogether. Some were removed to make way for wider roads; others survived only as ornaments. By the late twentieth century, the idea of drinking from a public tap had come to seem slightly unhygienic, even faintly embarrassing. When people wanted a drink while they were out, they bought one."},
+          {"label": null, "text": "The rise of bottled water reinforced this habit. What began as a niche product associated with health resorts became, within a generation, an everyday purchase. Clever marketing presented it as purer and more natural than tap water, even though tap water in Britain is subject to rigorous testing and is, in my view, generally of very high quality. It seems to me that this was one of the more remarkable achievements of modern advertising: persuading millions of people to pay hundreds of times more for something they could obtain almost free from their own kitchens."},
+          {"label": null, "text": "What has changed is not the quality of the water but public attitudes towards plastic. As images of polluted oceans and littered beaches became familiar, the single-use bottle turned from a symbol of healthy living into a symbol of waste. Reusable bottles became fashionable, and with them came a practical problem: where could people refill them? Several answers have emerged. Some campaigns encourage cafés and shops to display a sticker in their window, indicating that anyone may come in and fill a bottle free of charge without being expected to buy anything. Mobile apps now show the locations of these places on a map. And many local authorities have begun, once again, to install public fountains."},
+          {"label": null, "text": "The new generation of fountains looks very different from its Victorian ancestors. Typically made of steel, they are designed mainly for refilling bottles rather than for drinking from directly, and many include a lower spout so that dogs can drink too. In the coastal town of Carnmouth, for example, the council installed six refill stations along its seafront in a single year. An officer there told me that the most popular one supplied the equivalent of around four hundred bottles a day during the summer, and that complaints about plastic litter on the beach fell noticeably over the same period. Whether the two facts are directly connected is hard to prove, but the council regards the scheme as a success and plans to install further fountains in the town centre."},
+          {"label": null, "text": "Not everyone is convinced. Fountains cost money to install, and considerably more to maintain: they must be cleaned regularly, and the water tested to make sure it remains safe. Critics point out that a badly maintained fountain is worse than none at all, since a single case of illness could undo years of effort to rebuild public confidence. There is also the problem of vandalism, which has forced some councils to remove fountains within months of installing them. These are real concerns, and I do not think they should be dismissed. But it is worth remembering that public toilets, benches and bus shelters face exactly the same difficulties, and few people would argue that towns should do without those."},
+          {"label": null, "text": "Perhaps the strongest argument for the drinking fountain is not environmental at all, but social. Free water is one of the few things a town centre can offer that requires no purchase, no membership and no particular status. For people sleeping rough, for children on their way home from school, and for older people who may hesitate to walk into a café without buying something, a fountain is a small but meaningful sign that public space belongs to everyone. In that sense, the new fountains are closer in spirit to their Victorian predecessors than their modern design suggests. The reformers who built the originals would, I suspect, have approved."}
+        ],
+        "question_groups": [
+          {
+            "type": "multiple_choice",
+            "instructions": "Choose the correct letter, A, B, C or D.",
+            "title": null,
+            "questions": [
+              {"number": 28, "text": "According to the writer, the nineteenth-century reformers who campaigned for fountains", "options": [{"key": "A", "text": "hoped to reduce the amount of alcohol people drank."}, {"key": "B", "text": "wanted to create work for local craftsmen."}, {"key": "C", "text": "were mainly interested in making towns more attractive."}, {"key": "D", "text": "were unaware of the link between water and disease."}], "answer": ["A"], "explanation": "The reformers 'were often motivated as much by concern about drunkenness as by concern about disease'."},
+              {"number": 29, "text": "Why did most people stop using public fountains in the twentieth century?", "options": [{"key": "A", "text": "The fountains were linked to outbreaks of illness."}, {"key": "B", "text": "Most homes had a water supply of their own."}, {"key": "C", "text": "The fountains were removed to widen roads."}, {"key": "D", "text": "Councils charged people to use them."}], "answer": ["B"], "explanation": "'As piped water reached almost every home, few people needed to drink in the street'; only some fountains were removed for roads."},
+              {"number": 30, "text": "What does the writer say about bottled water?", "options": [{"key": "A", "text": "It is tested more carefully than tap water."}, {"key": "B", "text": "Its success was largely due to the way it was marketed."}, {"key": "C", "text": "It was first sold in cafés and shops."}, {"key": "D", "text": "It has become cheaper over time."}], "answer": ["B"], "explanation": "'Clever marketing presented it as purer', which the writer calls 'one of the more remarkable achievements of modern advertising'."},
+              {"number": 31, "text": "What is said about the refill stations in Carnmouth?", "options": [{"key": "A", "text": "Some have been removed because of vandalism."}, {"key": "B", "text": "They were installed after complaints from local people."}, {"key": "C", "text": "They have definitely reduced litter on the beach."}, {"key": "D", "text": "The council intends to install more of them."}], "answer": ["D"], "explanation": "The council 'plans to install further fountains in the town centre'; the link with less litter is 'hard to prove'."}
+            ]
+          },
+          {
+            "type": "yes_no_not_given",
+            "instructions": "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+            "title": null,
+            "questions": [
+              {"number": 32, "text": "Bottled water usually tastes better than tap water.", "answer": ["NOT GIVEN"], "explanation": "The writer discusses the quality, testing and price of tap water but never comments on taste."},
+              {"number": 33, "text": "Persuading people to pay for bottled water was an impressive achievement of advertising.", "answer": ["YES"], "explanation": "'It seems to me that this was one of the more remarkable achievements of modern advertising.'"},
+              {"number": 34, "text": "Worries about the cost and maintenance of fountains are not worth taking seriously.", "answer": ["NO"], "explanation": "'These are real concerns, and I do not think they should be dismissed.'"},
+              {"number": 35, "text": "Cafés that offer free refills should receive money from local councils.", "answer": ["NOT GIVEN"], "explanation": "The writer describes the sticker campaigns but says nothing about councils paying cafés."},
+              {"number": 36, "text": "The social benefits of fountains may matter more than their environmental benefits.", "answer": ["YES"], "explanation": "'Perhaps the strongest argument for the drinking fountain is not environmental at all, but social.'"}
+            ]
+          },
+          {
+            "type": "gap_fill",
+            "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+            "title": "Refilling a reusable bottle",
+            "word_limit": 1,
+            "questions": [
+              {"number": 37, "text": "Changing attitudes towards ____ led to the popularity of reusable bottles.", "answer": ["plastic"], "explanation": "'What has changed is... public attitudes towards plastic', and reusable bottles then became fashionable."},
+              {"number": 38, "text": "Some cafés and shops display a ____ to show that people can fill their bottles there for free.", "answer": ["sticker"], "explanation": "Campaigns encourage them 'to display a sticker in their window'."},
+              {"number": 39, "text": "People can use ____ to find out where these places are.", "answer": ["apps"], "explanation": "'Mobile apps now show the locations of these places on a map.'"},
+              {"number": 40, "text": "Modern public fountains are usually made of ____ and are mainly intended for refilling bottles.", "answer": ["steel"], "explanation": "The new fountains are 'typically made of steel' and 'designed mainly for refilling bottles'."}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

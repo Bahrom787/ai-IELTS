@@ -1,0 +1,380 @@
+{
+  "kind": "listening",
+  "slug": "listening-test-1",
+  "title": "Listening Practice Test 1",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "A complete four-part IELTS-style Listening test: booking a bike maintenance course, a tour of a restored market hall, a student project meeting about imperfect fruit and vegetables, and a lecture on lichens as indicators of air quality.",
+    "difficulty": "medium",
+    "duration_minutes": 30,
+    "attribution": "Original material written for AI IELTS.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Part 1",
+        "context": "A man phones a community cycling workshop to book a place on an evening bike maintenance course.",
+        "audio_url": null,
+        "voices": {"Assistant": "female", "Tomas": "male"},
+        "transcript": [
+          {"speaker": "Assistant", "text": "Good afternoon, Spoke and Chain Community Workshop, Hannah speaking. How can I help?"},
+          {"speaker": "Tomas", "text": "Oh, hello. I saw something about evening courses in bike maintenance, and I wondered whether there were still any places available."},
+          {"speaker": "Assistant", "text": "There are, yes, on most of them. Let me just open a booking form and I can take your details as we go. Could I have your name, please?"},
+          {"speaker": "Tomas", "text": "It's Tomas Brennick."},
+          {"speaker": "Assistant", "text": "And how do you spell your surname?"},
+          {"speaker": "Tomas", "text": "B-R-E-N-N-I-C-K."},
+          {"speaker": "Assistant", "text": "B-R-E-N-N-I-C-K. Thank you. And could I have your postcode?"},
+          {"speaker": "Tomas", "text": "Yes, it's BH7 ... sorry, no, that's my old one. I moved last month. It's BH9 4QD."},
+          {"speaker": "Assistant", "text": "BH9 4QD. Lovely. Now, we run slightly different courses depending on the kind of bike people ride, because the gears and brakes vary quite a lot. What have you got?"},
+          {"speaker": "Tomas", "text": "Well, for years I had a mountain bike, but I sold it when I started commuting by train. These days I've got a folding bike that I take on the train with me."},
+          {"speaker": "Assistant", "text": "A folding bike, right. That's useful to know, because the wheels are smaller and the hinges need a bit of extra attention. Our city bike course covers all of that, so it would suit you well."},
+          {"speaker": "Tomas", "text": "Great. And when does it run?"},
+          {"speaker": "Assistant", "text": "We've got two groups. The Tuesday group is completely full now, I'm afraid, but there are three places left on Thursday."},
+          {"speaker": "Tomas", "text": "Thursday's fine for me. What time does it start?"},
+          {"speaker": "Assistant", "text": "The sessions used to start at six, but a lot of people couldn't get here straight from work, so we moved them back. They now begin at half past six and finish at about half past eight."},
+          {"speaker": "Tomas", "text": "That's much easier for me. And how many weeks does the course last?"},
+          {"speaker": "Assistant", "text": "Originally it was a six-week course, but we found we could cover everything properly in five, so it's five weeks now."},
+          {"speaker": "Tomas", "text": "And what's the cost?"},
+          {"speaker": "Assistant", "text": "The standard fee is ninety-five pounds. But if you live in the borough you get ten pounds off, and with your new postcode you're entitled to that."},
+          {"speaker": "Tomas", "text": "Oh good, so that makes it eighty-five."},
+          {"speaker": "Assistant", "text": "Eighty-five pounds, that's right. You can pay on the first evening, by card or cash."},
+          {"speaker": "Tomas", "text": "Do I need to buy any tools before I start?"},
+          {"speaker": "Assistant", "text": "No, all the tools are provided, and we have aprons as well, so you don't need to worry about your clothes. The one thing we do ask everyone to bring is a pair of gloves. It gets very oily, and for hygiene reasons we can't lend those out."},
+          {"speaker": "Tomas", "text": "Gloves, fine. And where should I leave the bike when I arrive? I'd rather not lock it up on the street."},
+          {"speaker": "Assistant", "text": "Unfortunately there isn't room for bikes inside the workshop until your session begins, and the car park next door belongs to the supermarket, so you can't use that. But there's a covered bike shelter right beside our front door, with a code lock. I'll text you the code before the first session."},
+          {"speaker": "Tomas", "text": "Perfect."},
+          {"speaker": "Assistant", "text": "Just one last question, for our records. How did you hear about the course? Was it through our website?"},
+          {"speaker": "Tomas", "text": "Actually, I looked for a website but couldn't find one. A friend had mentioned that you'd opened, but it was only when I saw a poster on the noticeboard in the library that I found out about the courses."},
+          {"speaker": "Assistant", "text": "That's really helpful, thank you. We'll make sure we put a few more posters up there. So, that's all booked for you, Tomas. We'll see you on Thursday."}
+        ],
+        "question_groups": [
+          {
+            "type": "gap_fill",
+            "instructions": "Complete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+            "title": "Spoke and Chain Community Workshop: course booking form",
+            "options": null,
+            "word_limit": 3,
+            "questions": [
+              {"number": 1, "text": "Surname: ____", "options": null, "answer": ["Brennick"], "explanation": "Tomas spells his surname 'B-R-E-N-N-I-C-K'."},
+              {"number": 2, "text": "Postcode: ____", "options": null, "answer": ["BH9 4QD", "BH94QD"], "explanation": "He corrects himself: BH7 is his old postcode and the new one is 'BH9 4QD'."},
+              {"number": 3, "text": "Type of bike: ____", "options": null, "answer": ["folding", "folding bike", "a folding bike"], "explanation": "He sold his mountain bike and now has 'a folding bike that I take on the train'."},
+              {"number": 4, "text": "Day of course: ____", "options": null, "answer": ["Thursday", "Thursdays"], "explanation": "The Tuesday group is full, but 'there are three places left on Thursday'."},
+              {"number": 5, "text": "Start time: ____", "options": null, "answer": ["6.30", "6:30", "6.30 pm", "6:30 pm", "6.30pm", "6:30pm", "18:30", "18.30", "half past six"], "explanation": "Sessions used to start at six but 'now begin at half past six'."},
+              {"number": 6, "text": "Length of course: ____ weeks", "options": null, "answer": ["5", "five"], "explanation": "It was originally six weeks but 'it's five weeks now'."},
+              {"number": 7, "text": "Fee to pay: £____", "options": null, "answer": ["85", "eighty-five", "eighty five"], "explanation": "The standard fee is £95 with ten pounds off for borough residents, so 'eighty-five pounds'."}
+            ]
+          },
+          {
+            "type": "multiple_choice",
+            "instructions": "Choose the correct letter, A, B or C.",
+            "title": null,
+            "options": null,
+            "word_limit": null,
+            "questions": [
+              {
+                "number": 8,
+                "text": "What must Tomas bring to the first session?",
+                "options": [
+                  {"key": "A", "text": "his own tools"},
+                  {"key": "B", "text": "a pair of gloves"},
+                  {"key": "C", "text": "an apron"}
+                ],
+                "answer": ["B"],
+                "explanation": "Tools and aprons are provided; 'the one thing we do ask everyone to bring is a pair of gloves'."
+              },
+              {
+                "number": 9,
+                "text": "Where should Tomas leave his bike?",
+                "options": [
+                  {"key": "A", "text": "inside the workshop"},
+                  {"key": "B", "text": "in the supermarket car park"},
+                  {"key": "C", "text": "in a shelter by the entrance"}
+                ],
+                "answer": ["C"],
+                "explanation": "There is no room inside and the car park is the supermarket's, but 'there's a covered bike shelter right beside our front door'."
+              },
+              {
+                "number": 10,
+                "text": "How did Tomas find out about the courses?",
+                "options": [
+                  {"key": "A", "text": "from a friend"},
+                  {"key": "B", "text": "from the workshop's website"},
+                  {"key": "C", "text": "from a poster in the library"}
+                ],
+                "answer": ["C"],
+                "explanation": "A friend only mentioned the workshop had opened; he learned about the courses 'when I saw a poster on the noticeboard in the library'."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Part 2",
+        "context": "A volunteer guide welcomes visitors to a restored Victorian market hall and explains the plans for its opening festival.",
+        "audio_url": null,
+        "voices": {"Guide": "male"},
+        "transcript": [
+          {"speaker": "Guide", "text": "Good morning, everyone, and welcome to the Old Corn Exchange here in Halbury. My name's Owen, and I'm one of the volunteers who've been involved in bringing this wonderful building back to life. Before we walk round, I'd like to tell you a little about its history and about what's happening during the opening festival next month."},
+          {"speaker": "Guide", "text": "The Corn Exchange was built in the 1860s as a place where farmers and grain merchants could meet to buy and sell. Many of you will remember it as the Regal Cinema, which it became in the 1950s. I certainly spent plenty of Saturday afternoons in here as a boy. But the cinema closed a long time ago, and for the thirty years before the restoration began, the building was used as a warehouse by a furniture company. That's why, when we first came in, the floors were in such a terrible state: decades of heavy wardrobes being dragged across them."},
+          {"speaker": "Guide", "text": "People often ask me whether the town council paid for the work. The council did contribute a small amount towards the original building survey, and we applied for a national heritage grant, not once but twice, and were turned down both times. In the end, the vast majority of the money came from local residents, through individual donations and a fundraising campaign that ran for almost four years. So this really is the town's building."},
+          {"speaker": "Guide", "text": "If you look up, you'll see the roof, which is probably the most striking feature. When the engineers first inspected it, they were convinced the whole thing would have to be taken down and rebuilt. In fact, once they got up there, they found that the original cast-iron frame was perfectly sound. So it was kept and repainted, and only the glass was replaced, with modern safety glass that lets in just as much light."},
+          {"speaker": "Guide", "text": "The ground floor will be used as an indoor market six days a week. We want to support small businesses, so rents are kept low for everyone, but stallholders who sell food or goods produced within twenty miles of Halbury pay a lower rent still. There's no requirement to open on Sundays, and contracts run month by month, so traders aren't tied in for long periods."},
+          {"speaker": "Guide", "text": "Now, a practical point about the opening weekend. The Market Street car park, which most of you probably use, will be closed for resurfacing that weekend, and the spaces down by the river are for residents only. So please use the park-and-ride site on the Westbury Road. Buses will run from there every ten minutes, and they stop right outside the main doors."},
+          {"speaker": "Guide", "text": "Let me tell you where everything will be during the festival. We'd originally planned to hold the baking demonstrations in the main hall, but the ovens need proper ventilation, so they'll now be out in the courtyard, under a large awning. The local history exhibition, with photographs of the building through the years, will be in the old weighing room, where farmers' grain used to be checked. We did consider the basement for it, but it's still a little too damp for old photographs."},
+          {"speaker": "Guide", "text": "The basement itself, where the grain was once stored, has been turned into a bright craft and play space, so that's where the children's activities will be. For the live music, some people suggested the clock tower, but it's really only big enough for the small guided tours we'll be running up there. So the bands will be playing on the balcony, which looks down over the main hall, so everyone can hear them while they shop. And finally, if you have any questions over the weekend, the information desk will be in the east gallery, just to your left as you come in through the main entrance."},
+          {"speaker": "Guide", "text": "Right, let's start the tour. If you'd like to follow me through to the courtyard ..."}
+        ],
+        "question_groups": [
+          {
+            "type": "multiple_choice",
+            "instructions": "Choose the correct letter, A, B or C.",
+            "title": null,
+            "options": null,
+            "word_limit": null,
+            "questions": [
+              {
+                "number": 11,
+                "text": "What was the building used for immediately before the restoration?",
+                "options": [
+                  {"key": "A", "text": "a cinema"},
+                  {"key": "B", "text": "a furniture warehouse"},
+                  {"key": "C", "text": "a grain market"}
+                ],
+                "answer": ["B"],
+                "explanation": "It was a cinema in the 1950s, but 'for the thirty years before the restoration' it was 'a warehouse by a furniture company'."
+              },
+              {
+                "number": 12,
+                "text": "Where did most of the money for the restoration come from?",
+                "options": [
+                  {"key": "A", "text": "the town council"},
+                  {"key": "B", "text": "a national heritage grant"},
+                  {"key": "C", "text": "local residents"}
+                ],
+                "answer": ["C"],
+                "explanation": "The council gave a small amount and the grant was refused twice; 'the vast majority of the money came from local residents'."
+              },
+              {
+                "number": 13,
+                "text": "What does the guide say about the roof?",
+                "options": [
+                  {"key": "A", "text": "It had to be completely rebuilt."},
+                  {"key": "B", "text": "Its original iron frame was kept."},
+                  {"key": "C", "text": "Its original glass was reused."}
+                ],
+                "answer": ["B"],
+                "explanation": "Engineers expected to rebuild it, but 'the original cast-iron frame was perfectly sound. So it was kept'; only the glass was replaced."
+              },
+              {
+                "number": 14,
+                "text": "Market traders can pay a lower rent if they",
+                "options": [
+                  {"key": "A", "text": "sell locally produced goods."},
+                  {"key": "B", "text": "agree to open on Sundays."},
+                  {"key": "C", "text": "sign a long-term contract."}
+                ],
+                "answer": ["A"],
+                "explanation": "'Stallholders who sell food or goods produced within twenty miles of Halbury pay a lower rent still'; Sunday opening is not required and contracts are monthly."
+              },
+              {
+                "number": 15,
+                "text": "During the opening weekend, visitors arriving by car should park",
+                "options": [
+                  {"key": "A", "text": "in the Market Street car park."},
+                  {"key": "B", "text": "beside the river."},
+                  {"key": "C", "text": "at the park-and-ride site."}
+                ],
+                "answer": ["C"],
+                "explanation": "Market Street car park is closed and the river spaces are for residents, 'so please use the park-and-ride site on the Westbury Road'."
+              }
+            ]
+          },
+          {
+            "type": "matching",
+            "instructions": "Where will each of the following be during the festival? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 16–20.",
+            "title": "Locations",
+            "options": [
+              {"key": "A", "text": "the main hall"},
+              {"key": "B", "text": "the courtyard"},
+              {"key": "C", "text": "the east gallery"},
+              {"key": "D", "text": "the basement"},
+              {"key": "E", "text": "the clock tower"},
+              {"key": "F", "text": "the old weighing room"},
+              {"key": "G", "text": "the balcony"}
+            ],
+            "word_limit": null,
+            "questions": [
+              {"number": 16, "text": "baking demonstrations", "options": null, "answer": ["B"], "explanation": "They were planned for the main hall, but 'they'll now be out in the courtyard'."},
+              {"number": 17, "text": "local history exhibition", "options": null, "answer": ["F"], "explanation": "The exhibition 'will be in the old weighing room'; the basement is too damp."},
+              {"number": 18, "text": "children's activities", "options": null, "answer": ["D"], "explanation": "The basement is now a craft and play space, 'so that's where the children's activities will be'."},
+              {"number": 19, "text": "live music", "options": null, "answer": ["G"], "explanation": "The clock tower is too small, 'so the bands will be playing on the balcony'."},
+              {"number": 20, "text": "information desk", "options": null, "answer": ["C"], "explanation": "'The information desk will be in the east gallery'."}
+            ]
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Part 3",
+        "context": "Two business students, Maya and Josh, meet their tutor to discuss their research project on how shoppers respond to imperfect fruit and vegetables.",
+        "audio_url": null,
+        "voices": {"Tutor": "male", "Maya": "female", "Josh": "male"},
+        "transcript": [
+          {"speaker": "Tutor", "text": "Come in, both of you, and have a seat. So, this is the progress meeting for your consumer behaviour project. Remind me what you've been looking at."},
+          {"speaker": "Maya", "text": "We're studying how shoppers react to imperfect fruit and vegetables. You know, oddly shaped carrots, apples with marks on the skin, that kind of thing."},
+          {"speaker": "Tutor", "text": "And what drew you to that topic?"},
+          {"speaker": "Josh", "text": "Well, there was a lot about food waste in the news last year, but honestly, that wasn't really it. I work weekends in the fruit and vegetable section of a supermarket, and I kept seeing perfectly good produce being thrown out just because nobody wanted to pick it up."},
+          {"speaker": "Maya", "text": "We'd both done the sustainability module as well, but that was mostly about packaging. So it was really Josh's job that got us started."},
+          {"speaker": "Tutor", "text": "Good. And how did the survey go?"},
+          {"speaker": "Maya", "text": "We got a hundred and twenty responses, which was more than we'd hoped for, and the store manager was very supportive the whole time. The real problem was question seven. We asked people whether they'd buy 'cosmetically imperfect' produce, and quite a few people clearly didn't understand what we meant by 'cosmetically'."},
+          {"speaker": "Josh", "text": "Some of them thought it had something to do with make-up! So we've had to treat the answers to that question with a lot of caution."},
+          {"speaker": "Tutor", "text": "Well, that's a lesson learned about piloting a questionnaire. What about the findings? Anything unexpected?"},
+          {"speaker": "Josh", "text": "We assumed price would be the main factor, and it was important, but that wasn't a surprise. What did surprise us was age. We expected younger shoppers to be more open-minded, but it was actually the over-sixties who were the most willing to buy imperfect items."},
+          {"speaker": "Maya", "text": "Several of them told us they remembered a time when vegetables always looked like that."},
+          {"speaker": "Tutor", "text": "That's interesting. You'll need to be careful about generalising from one store, though. Have you thought about putting your results alongside other data?"},
+          {"speaker": "Maya", "text": "We wondered about using government statistics on food waste."},
+          {"speaker": "Tutor", "text": "They're very broad, and they won't tell you anything about shoppers' attitudes. What I'd suggest is that you find a comparable published study carried out in a different country, and see whether the same age pattern appears there."},
+          {"speaker": "Josh", "text": "We did think about talking to farmers, too ..."},
+          {"speaker": "Tutor", "text": "That's a whole separate project. Stick to the comparison study. So, what are your next steps?"},
+          {"speaker": "Josh", "text": "We'd thought about repeating the survey online, but realistically we haven't got time before the deadline."},
+          {"speaker": "Maya", "text": "So instead we've arranged to interview the store manager about how the shop decides which items to reduce in price. That's happening next Wednesday."},
+          {"speaker": "Tutor", "text": "Excellent. Now, I've read through your draft report, so let's go through it section by section. The introduction is fine in terms of content, but it runs to nearly two pages. You need to get to the point much more quickly."},
+          {"speaker": "Maya", "text": "OK. And the literature review?"},
+          {"speaker": "Tutor", "text": "Actually, that's the strongest part of the report. It's clearly organised, and you move logically from the general research to the specific studies that matter to you. I wouldn't change it."},
+          {"speaker": "Josh", "text": "What about the methodology? We weren't sure about that section."},
+          {"speaker": "Tutor", "text": "The content is fine, but you've put the full questionnaire right in the middle of it, and that really breaks the flow. Take it out of that section and put it at the back as an appendix."},
+          {"speaker": "Maya", "text": "And the charts in the results section?"},
+          {"speaker": "Tutor", "text": "There's a mistake there. Your bar chart says seventy-two per cent of respondents would buy imperfect produce, but the table underneath says sixty-two. One of those figures is wrong."},
+          {"speaker": "Josh", "text": "Oh no. I'll check the raw data tonight."},
+          {"speaker": "Tutor", "text": "And finally, the conclusion. I'm not saying you should cut it; it's a reasonable length. But you make some quite strong claims about what supermarkets ought to do, and you haven't really supported them. I'd like to see you refer to specific figures from your survey to back them up."},
+          {"speaker": "Maya", "text": "That makes sense. Thanks, this has been really helpful."}
+        ],
+        "question_groups": [
+          {
+            "type": "multiple_choice",
+            "instructions": "Choose the correct letter, A, B or C.",
+            "title": null,
+            "options": null,
+            "word_limit": null,
+            "questions": [
+              {
+                "number": 21,
+                "text": "Why did the students choose their topic?",
+                "options": [
+                  {"key": "A", "text": "They had read news reports about food waste."},
+                  {"key": "B", "text": "One of them had noticed the problem at work."},
+                  {"key": "C", "text": "It followed on from a module they had studied."}
+                ],
+                "answer": ["B"],
+                "explanation": "Josh says the news 'wasn't really it' and Maya confirms 'it was really Josh's job that got us started'."
+              },
+              {
+                "number": 22,
+                "text": "What problem did the students have with their survey?",
+                "options": [
+                  {"key": "A", "text": "Too few people took part."},
+                  {"key": "B", "text": "The store manager withdrew his support."},
+                  {"key": "C", "text": "Some respondents misunderstood a question."}
+                ],
+                "answer": ["C"],
+                "explanation": "They had 120 responses and a supportive manager, but 'quite a few people clearly didn't understand what we meant by cosmetically'."
+              },
+              {
+                "number": 23,
+                "text": "What surprised the students about their findings?",
+                "options": [
+                  {"key": "A", "text": "how important price was"},
+                  {"key": "B", "text": "the attitude of older shoppers"},
+                  {"key": "C", "text": "how few shoppers had noticed imperfect items"}
+                ],
+                "answer": ["B"],
+                "explanation": "Price 'wasn't a surprise'; what surprised them was that 'the over-sixties' were 'the most willing to buy imperfect items'."
+              },
+              {
+                "number": 24,
+                "text": "The tutor suggests comparing their results with",
+                "options": [
+                  {"key": "A", "text": "government statistics on food waste."},
+                  {"key": "B", "text": "interviews with farmers."},
+                  {"key": "C", "text": "a similar study from another country."}
+                ],
+                "answer": ["C"],
+                "explanation": "He rejects government statistics and farmers, and suggests 'a comparable published study carried out in a different country'."
+              },
+              {
+                "number": 25,
+                "text": "What will the students do next?",
+                "options": [
+                  {"key": "A", "text": "repeat the survey online"},
+                  {"key": "B", "text": "interview a store manager"},
+                  {"key": "C", "text": "redesign their questionnaire"}
+                ],
+                "answer": ["B"],
+                "explanation": "There is no time to repeat the survey, 'so instead we've arranged to interview the store manager'."
+              }
+            ]
+          },
+          {
+            "type": "matching",
+            "instructions": "What comment does the tutor make about each part of the students' draft report? Choose FIVE answers from the box and write the correct letter, A–F, next to questions 26–30.",
+            "title": "Comments",
+            "options": [
+              {"key": "A", "text": "It is too long."},
+              {"key": "B", "text": "It needs more supporting evidence."},
+              {"key": "C", "text": "Part of it should be moved."},
+              {"key": "D", "text": "It is well organised."},
+              {"key": "E", "text": "It contains an error."},
+              {"key": "F", "text": "It should be removed."}
+            ],
+            "word_limit": null,
+            "questions": [
+              {"number": 26, "text": "introduction", "options": null, "answer": ["A"], "explanation": "'It runs to nearly two pages. You need to get to the point much more quickly.'"},
+              {"number": 27, "text": "literature review", "options": null, "answer": ["D"], "explanation": "'It's clearly organised, and you move logically from the general research to the specific studies.'"},
+              {"number": 28, "text": "methodology", "options": null, "answer": ["C"], "explanation": "The questionnaire 'breaks the flow' and should go 'at the back as an appendix'."},
+              {"number": 29, "text": "results charts", "options": null, "answer": ["E"], "explanation": "The chart says 72% but the table says 62%: 'One of those figures is wrong.'"},
+              {"number": 30, "text": "conclusion", "options": null, "answer": ["B"], "explanation": "The tutor says not to cut it, but the claims are not supported: 'refer to specific figures from your survey to back them up'."}
+            ]
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Part 4",
+        "context": "A lecturer in environmental science gives a talk about lichens and their use as indicators of air quality.",
+        "audio_url": null,
+        "voices": {"Lecturer": "female"},
+        "transcript": [
+          {"speaker": "Lecturer", "text": "Good morning. Today I want to look at a group of organisms that most people walk past without a second glance, but which have turned out to be remarkably useful to environmental scientists: lichens. You'll have seen them as grey, green or orange patches on walls, gravestones and tree bark. A lichen isn't actually a single organism at all. It's a partnership between a fungus and an alga, or in some cases a type of bacterium instead, living together so closely that they behave as one."},
+          {"speaker": "Lecturer", "text": "What makes lichens so useful for monitoring air quality comes down to the way they feed. Unlike most plants, they have no roots. They can't draw water and minerals up from the soil, so they absorb everything they need directly from the air and from rainwater, across their whole surface. And they have no way of filtering out what they don't need, so whatever is in the air ends up inside the lichen. They're also extremely slow-growing. Some species spread by only a few millimetres a year, which means a single patch on a stone may be decades or even centuries old, quietly recording the conditions around it."},
+          {"speaker": "Lecturer", "text": "Historically, the pollutant that did the most damage to lichens was sulphur dioxide, which was released mainly by burning coal. During the nineteenth century, naturalists noticed that lichens were disappearing from tree trunks in industrial areas, while they continued to flourish in the countryside just a few miles away. At the time, nobody fully understood why. We now know that sulphur dioxide dissolves in the moisture on the lichen's surface and damages the algal partner, so the whole organism effectively starves."},
+          {"speaker": "Lecturer", "text": "Researchers generally divide lichens into three groups according to their shape. There are crusty lichens, which are pressed flat against the surface like a coat of paint; leafy lichens, which have small lobes that lift away at the edges; and shrubby lichens, which some textbooks call bushy lichens, and which grow outwards in little branching tufts. Now, this matters, because the three groups differ in how much pollution they can tolerate. The crusty types are the toughest. The shrubby ones, with a large surface area exposed to the air, are the most sensitive, so if you find shrubby lichens growing on a tree, the air there is probably quite clean."},
+          {"speaker": "Lecturer", "text": "As sulphur levels fell in the late twentieth century, many sensitive species returned to our towns and cities. But the story didn't end there. Today, the bigger concern is nitrogen. Nitrogen compounds come partly from vehicle exhausts, but in rural areas the main source is farming, especially fertilisers and animal waste. Interestingly, some lichens actually thrive on extra nitrogen, so scientists now pay attention to which species are present, not simply how many."},
+          {"speaker": "Lecturer", "text": "This is where ordinary members of the public come in. In one recent citizen science survey, several thousand volunteers recorded the lichens on trees near their homes. Each volunteer was sent a laminated card with photographs of about a dozen easily recognised species, so no specialist knowledge was needed. Naturally, scientists were cautious about data collected by amateurs, so the results were checked against readings from official monitoring stations, and the match turned out to be surprisingly close."},
+          {"speaker": "Lecturer", "text": "So why use lichens at all, when we have electronic instruments? Well, instruments are expensive, and there are relatively few of them, whereas lichens are everywhere. But the main advantage is a different one. An instrument tells you what the air is like on a particular day, and its readings can be distorted by short peaks, such as a traffic jam on a busy morning. A lichen, because it grows so slowly, reflects the average conditions over many years. In other words, it gives us the long-term picture. Next week, we'll look at how similar methods are being used to monitor water quality in rivers."}
+        ],
+        "question_groups": [
+          {
+            "type": "gap_fill",
+            "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+            "title": "Lichens as indicators of air quality",
+            "options": null,
+            "word_limit": 1,
+            "questions": [
+              {"number": 31, "text": "A lichen is a partnership between a fungus and an ____ (or sometimes a bacterium).", "options": null, "answer": ["alga", "algae"], "explanation": "'It's a partnership between a fungus and an alga, or in some cases a type of bacterium.'"},
+              {"number": 32, "text": "Lichens have no ____, so they take in water and minerals from the air.", "options": null, "answer": ["roots"], "explanation": "'Unlike most plants, they have no roots ... they absorb everything they need directly from the air.'"},
+              {"number": 33, "text": "Some species grow by only a few ____ per year.", "options": null, "answer": ["millimetres", "millimeters", "mm"], "explanation": "'Some species spread by only a few millimetres a year.'"},
+              {"number": 34, "text": "The most damaging pollutant in the past was ____ dioxide, mainly from burning coal.", "options": null, "answer": ["sulphur", "sulfur"], "explanation": "'The pollutant that did the most damage to lichens was sulphur dioxide, which was released mainly by burning coal.'"},
+              {"number": 35, "text": "In the 19th century, lichens disappeared from trees in ____ areas.", "options": null, "answer": ["industrial"], "explanation": "'Lichens were disappearing from tree trunks in industrial areas.'"},
+              {"number": 36, "text": "Lichens that grow in branching tufts are called ____ (or bushy) lichens.", "options": null, "answer": ["shrubby"], "explanation": "'Shrubby lichens, which some textbooks call bushy lichens, ... grow outwards in little branching tufts.'"},
+              {"number": 37, "text": "This group is the most ____ to pollution.", "options": null, "answer": ["sensitive"], "explanation": "'The shrubby ones ... are the most sensitive.'"},
+              {"number": 38, "text": "In rural areas, most nitrogen pollution comes from ____.", "options": null, "answer": ["farming"], "explanation": "'In rural areas the main source is farming, especially fertilisers and animal waste.'"},
+              {"number": 39, "text": "Survey volunteers identified species using a ____ with photographs.", "options": null, "answer": ["card"], "explanation": "'Each volunteer was sent a laminated card with photographs of about a dozen easily recognised species.'"},
+              {"number": 40, "text": "Unlike instruments, lichens are not affected by short ____ in pollution; they show long-term averages.", "options": null, "answer": ["peaks"], "explanation": "Instrument readings 'can be distorted by short peaks', whereas a lichen 'reflects the average conditions over many years'."}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "writing",
+  "slug": "task2-opinion-remote-work",
+  "title": "Working from Home",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Эссе-мнение (agree/disagree): должны ли работодатели разрешать сотрудникам часть недели работать из дома.",
+    "difficulty": "medium",
+    "task_type": 2,
+    "prompt": "Some people believe that employers should allow their staff to work from home for at least part of every week.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "instructions": "Write at least 250 words.",
+    "min_words": 250,
+    "time_minutes": 40,
+    "visual": null,
+    "bullets": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "speaking",
+  "slug": "speaking-learning",
+  "title": "Learning New Skills",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Тема «Обучение»: учёба или работа, навык, освоенный вне школы, и обучение в течение жизни.",
+    "difficulty": "easy",
+    "part1": {
+      "topic": "Work or studies",
+      "questions": [
+        "Do you work or are you a student?",
+        "What do you like most about your job or your studies?",
+        "Is there anything you would like to change about it?",
+        "What do you usually do during your breaks?"
+      ]
+    },
+    "part2": {
+      "topic": "A skill learned outside school",
+      "cue_card": "Describe a skill you learned outside school or university.",
+      "bullets": [
+        "what the skill is",
+        "how you learned it",
+        "how long it took you to learn",
+        "and explain how this skill has been useful to you"
+      ],
+      "preparation_seconds": 60,
+      "speaking_seconds": 120
+    },
+    "part3": {
+      "topic": "Learning and skills",
+      "questions": [
+        "What practical skills do you think every adult should have?",
+        "Is it better to learn a skill from a teacher or by yourself? Why?",
+        "Why do some people continue learning new things when they are older?",
+        "How has the internet changed the way people learn?",
+        "Should employers pay for their staff to learn new skills?"
+      ]
+    }
+  }
+}

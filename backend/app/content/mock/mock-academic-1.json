@@ -1,0 +1,16 @@
+{
+  "kind": "mock",
+  "slug": "mock-academic-1",
+  "title": "Academic Mock Exam 1",
+  "module": "academic",
+  "published": true,
+  "data": {
+    "description": "Полный пробный экзамен IELTS Academic: Listening, Reading, Writing (графики и эссе) и Speaking.",
+    "difficulty": "medium",
+    "listening": "listening-test-1",
+    "reading": "academic-reading-test-1",
+    "writing_task1": "academic-task1-line-electricity",
+    "writing_task2": "task2-opinion-remote-work",
+    "speaking": "speaking-technology"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "writing",
+  "slug": "academic-task1-table-attractions",
+  "title": "Visitors to Regional Attractions",
+  "module": "academic",
+  "published": true,
+  "data": {
+    "description": "Таблица: число посетителей пяти типов достопримечательностей прибрежного региона в 2008, 2013 и 2018 годах.",
+    "difficulty": "hard",
+    "task_type": 1,
+    "prompt": "The table below shows the number of visitors to five types of tourist attraction in a coastal region in 2008, 2013 and 2018. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "instructions": "Write at least 150 words.",
+    "min_words": 150,
+    "time_minutes": 20,
+    "visual": {
+      "kind": "table",
+      "title": "Visitors to attractions in a coastal region (thousands)",
+      "x_label": "Type of attraction",
+      "y_label": "Visitors (thousands)",
+      "unit": "thousand",
+      "categories": [
+        "Museums and galleries",
+        "Historic houses",
+        "Zoos and aquariums",
+        "Theme parks",
+        "Nature reserves"
+      ],
+      "series": [
+        {
+          "name": "2008",
+          "values": [
+            412,
+            286,
+            195,
+            620,
+            98
+          ]
+        },
+        {
+          "name": "2013",
+          "values": [
+            468,
+            274,
+            241,
+            588,
+            152
+          ]
+        },
+        {
+          "name": "2018",
+          "values": [
+            530,
+            301,
+            236,
+            655,
+            219
+          ]
+        }
+      ]
+    },
+    "bullets": []
+  }
+}

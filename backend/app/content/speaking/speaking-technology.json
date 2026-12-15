@@ -1,0 +1,43 @@
+{
+  "kind": "speaking",
+  "slug": "speaking-technology",
+  "title": "Technology in Everyday Life",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Тема «Технологии»: мобильные телефоны, полезное устройство и влияние технологий на общество.",
+    "difficulty": "medium",
+    "part1": {
+      "topic": "Mobile phones",
+      "questions": [
+        "How often do you use your mobile phone each day?",
+        "What do you mostly use your phone for?",
+        "Have you ever tried to spend a day without your phone? Why or why not?",
+        "Do you think you will change your phone soon? Why?",
+        "Is it common for older people in your country to use smartphones?"
+      ]
+    },
+    "part2": {
+      "topic": "A useful piece of technology",
+      "cue_card": "Describe a piece of technology, other than a phone, that you find useful.",
+      "bullets": [
+        "what it is",
+        "when and how you got it",
+        "how often you use it",
+        "and explain why it is useful to you"
+      ],
+      "preparation_seconds": 60,
+      "speaking_seconds": 120
+    },
+    "part3": {
+      "topic": "Technology and society",
+      "questions": [
+        "In what ways has technology changed how people communicate with each other?",
+        "Do you think people rely too much on technology nowadays? Why?",
+        "Why do some older people find it difficult to adopt new technology?",
+        "Should schools teach children how to use technology responsibly? How?",
+        "What kinds of jobs do you think will be replaced by machines in the future?"
+      ]
+    }
+  }
+}

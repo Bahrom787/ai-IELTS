@@ -1,0 +1,63 @@
+{
+  "kind": "writing",
+  "slug": "academic-task1-bar-commuting",
+  "title": "Commuting to Work in Five Cities",
+  "module": "academic",
+  "published": true,
+  "data": {
+    "description": "Столбчатая диаграмма: доля работников пяти городов, добирающихся на работу на машине, общественном транспорте и велосипеде.",
+    "difficulty": "easy",
+    "task_type": 1,
+    "prompt": "The bar chart below shows the percentage of workers in five cities who travelled to work by car, by public transport and by bicycle in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "instructions": "Write at least 150 words.",
+    "min_words": 150,
+    "time_minutes": 20,
+    "visual": {
+      "kind": "bar",
+      "title": "Main way of travelling to work, 2023 (% of workers)",
+      "x_label": "City",
+      "y_label": "Percentage of workers",
+      "unit": "%",
+      "categories": [
+        "Ashford Bay",
+        "Kingsmere",
+        "Redfield",
+        "Lowton",
+        "Merriton"
+      ],
+      "series": [
+        {
+          "name": "Car",
+          "values": [
+            58,
+            34,
+            46,
+            22,
+            63
+          ]
+        },
+        {
+          "name": "Public transport",
+          "values": [
+            27,
+            49,
+            31,
+            52,
+            18
+          ]
+        },
+        {
+          "name": "Bicycle",
+          "values": [
+            6,
+            9,
+            15,
+            18,
+            4
+          ]
+        }
+      ]
+    },
+    "bullets": []
+  }
+}

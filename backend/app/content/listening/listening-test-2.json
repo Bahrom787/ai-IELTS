@@ -1,0 +1,247 @@
+{
+  "kind": "listening",
+  "slug": "listening-test-2",
+  "title": "Listening Practice Test 2",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "A complete four-part IELTS-style Listening test: a lost-property report to a ferry company, a talk for new volunteers at a community repair café, a tutorial about a student research project on background music, and a lecture on whistled languages.",
+    "difficulty": "medium",
+    "duration_minutes": 30,
+    "sections": [
+      {
+        "number": 1,
+        "title": "Part 1",
+        "context": "A woman phones a ferry company's lost property office about a bag she left on board.",
+        "audio_url": null,
+        "voices": {"Officer": "male", "Erin": "female"},
+        "transcript": [
+          {"speaker": "Officer", "text": "Good afternoon, Westerly Ferries lost property office, Graham speaking. How can I help?"},
+          {"speaker": "Erin", "text": "Oh, hello. I came back from Innisbeg on one of your ferries at the weekend, and I think I left my bag on board. I was hoping someone might have handed it in."},
+          {"speaker": "Officer", "text": "Well, a lot of things do get handed in, so let's see. I'll need to fill in a report first, if that's all right. Could I start with your name?"},
+          {"speaker": "Erin", "text": "Yes, it's Erin Kelloway."},
+          {"speaker": "Officer", "text": "Could you spell the surname for me?"},
+          {"speaker": "Erin", "text": "Of course. It's K-E-L-L-O-W-A-Y."},
+          {"speaker": "Officer", "text": "So that's double L, and it ends in A-Y?"},
+          {"speaker": "Erin", "text": "That's right. People often write it with one L, but it's two."},
+          {"speaker": "Officer", "text": "Thanks. And what's the best number to reach you on?"},
+          {"speaker": "Erin", "text": "My mobile, really. It's 07931 604 238. Oh, sorry, no, I always do that. The end is two-two-eight, not two-three-eight. So it's 07931 604 228."},
+          {"speaker": "Officer", "text": "07931 604 228. Lovely. Now, what date did you travel?"},
+          {"speaker": "Erin", "text": "I went over on Friday the thirteenth and came back the next day, and it was on the way back that I lost it. So that was Saturday the fourteenth of November."},
+          {"speaker": "Officer", "text": "The fourteenth. And do you remember which sailing it was?"},
+          {"speaker": "Erin", "text": "The twenty to four from Innisbeg."},
+          {"speaker": "Officer", "text": "Right. Can you describe the bag for me?"},
+          {"speaker": "Erin", "text": "It's a rucksack, quite a large one. My sister always says it's black, but it's actually dark green. It's got a brown leather strap across the top."},
+          {"speaker": "Officer", "text": "Dark green, with a brown strap. Is there a name tag or anything like that on it?"},
+          {"speaker": "Erin", "text": "No, unfortunately not. I kept meaning to put one on."},
+          {"speaker": "Officer", "text": "And what was inside?"},
+          {"speaker": "Erin", "text": "There was a laptop charger and a woollen scarf. And my sketchbook, which is the thing I really care about. It's got about three months of drawings in it. My phone and purse were in my coat pocket, thank goodness."},
+          {"speaker": "Officer", "text": "A sketchbook. Now, can you remember where you were sitting?"},
+          {"speaker": "Erin", "text": "I started off out on the deck, but it was far too windy, so I went inside. The café was packed, so I didn't stay there either. I ended up in the upper lounge, by the big windows. I must have pushed the bag under my seat and forgotten all about it."},
+          {"speaker": "Officer", "text": "That happens a lot, actually. The upper lounge. Now, for our records, roughly how much would you say the contents are worth?"},
+          {"speaker": "Erin", "text": "Hmm. The charger was about sixty pounds, I think, and the scarf maybe fifty. Should I include the bag itself?"},
+          {"speaker": "Officer", "text": "Yes, please. The whole lot."},
+          {"speaker": "Erin", "text": "Then the rucksack was about seventy, so altogether it comes to around a hundred and eighty pounds."},
+          {"speaker": "Officer", "text": "A hundred and eighty. OK. Now, anything found on the Innisbeg route is brought back to our office at Portcallan terminal, and you can collect it from there."},
+          {"speaker": "Erin", "text": "Is that the office next to the ticket desk?"},
+          {"speaker": "Officer", "text": "No, that one only deals with bookings. Lost property is in the small separate building beside the taxi rank, just across from the main entrance."},
+          {"speaker": "Erin", "text": "The trouble is, I live quite a long way from Portcallan. Would it be possible to post it to me?"},
+          {"speaker": "Officer", "text": "Yes, we can do that, but there is a charge. For something small, like a wallet or a set of keys, it's four pounds fifty. A rucksack would go at the large parcel rate, which is eight pounds seventy-five."},
+          {"speaker": "Erin", "text": "That's fine. I'd much rather pay that than make the journey."},
+          {"speaker": "Officer", "text": "Then I'll need your address."},
+          {"speaker": "Erin", "text": "It's 22 Mill Lane, Wenhope Green, and the postcode is KT9 2LX."},
+          {"speaker": "Officer", "text": "KT9 2LS?"},
+          {"speaker": "Erin", "text": "No, it ends in X. Two, L, X."},
+          {"speaker": "Officer", "text": "Got it. So, if your rucksack turns up, we'll ring you within three working days, and you can pay the postage over the phone then."},
+          {"speaker": "Erin", "text": "That's brilliant. Thank you so much for your help."},
+          {"speaker": "Officer", "text": "You're welcome. Fingers crossed it's been found."}
+        ],
+        "question_groups": [
+          {
+            "type": "gap_fill",
+            "instructions": "Complete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+            "title": "Westerly Ferries: Lost Property Report",
+            "word_limit": 3,
+            "questions": [
+              {"number": 1, "text": "Caller's surname: ____", "answer": ["Kelloway"], "explanation": "Erin spells her surname 'K-E-L-L-O-W-A-Y', confirming it has a double L."},
+              {"number": 2, "text": "Contact number (mobile): ____", "answer": ["07931 604 228", "07931604228", "07931 604228"], "explanation": "She first says 238 but corrects herself: 'the end is two-two-eight', so 07931 604 228."},
+              {"number": 3, "text": "Date of crossing: ____", "answer": ["14 November", "14th November", "November 14", "November 14th", "14th of November", "fourteenth of November", "Saturday 14 November", "Saturday 14th November"], "explanation": "She lost it on the way back: 'Saturday the fourteenth of November' (the 13th was the outward journey)."},
+              {"number": 4, "text": "Item: large rucksack, ____ in colour, with a brown leather strap", "answer": ["dark green"], "explanation": "Her sister says it is black, 'but it's actually dark green'."},
+              {"number": 5, "text": "Contents: laptop charger, woollen scarf and a ____", "answer": ["sketchbook", "sketch book", "sketch-book"], "explanation": "Erin lists 'my sketchbook, which is the thing I really care about'."},
+              {"number": 6, "text": "Probably left under a seat in the ____", "answer": ["upper lounge"], "explanation": "The deck was too windy and the café was packed, so she 'ended up in the upper lounge'."},
+              {"number": 7, "text": "Estimated value of bag and contents: £____", "answer": ["180", "£180"], "explanation": "Charger £60, scarf £50 and rucksack £70 make 'around a hundred and eighty pounds'."},
+              {"number": 8, "text": "Collect from: small building beside the ____ at Portcallan terminal", "answer": ["taxi rank"], "explanation": "Not the office by the ticket desk; lost property is 'in the small separate building beside the taxi rank'."},
+              {"number": 9, "text": "Postage fee for a rucksack: £____", "answer": ["8.75", "£8.75"], "explanation": "Small items cost £4.50, but 'a rucksack would go at the large parcel rate, which is eight pounds seventy-five'."},
+              {"number": 10, "text": "Postcode for return: ____", "answer": ["KT9 2LX", "KT92LX"], "explanation": "Erin gives 'KT9 2LX' and corrects the officer's '2LS': 'it ends in X'."}
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Part 2",
+        "context": "The volunteer coordinator of a community repair café gives an introductory talk to new volunteers.",
+        "audio_url": null,
+        "voices": {"Priya": "female"},
+        "transcript": [
+          {"speaker": "Priya", "text": "Good morning, everyone, and welcome to Fernhill Repair Café. I'm Priya, and I've been the volunteer coordinator here for about three years. Before we start the tour, I'd like to tell you a bit about how we work, and then I'll go through each of the repair areas, because they're all organised slightly differently."},
+          {"speaker": "Priya", "text": "So, a little history first. The café began six years ago in the back room of the church hall, and two years later we moved into this building, the old primary school on Brook Street. People often assume we were set up to cut down on the amount of rubbish going to landfill. That's certainly a big benefit now, and we're proud of it. And because we never charge for repairs, we've become very important to families who are on a tight budget. But neither of those was the original idea. The founders were a group of retired engineers and technicians who were worried that young people were growing up without ever learning how things work, and they wanted somewhere to pass on practical skills to the next generation."},
+          {"speaker": "Priya", "text": "That idea still shapes the way we run things. We don't take bookings; people just turn up with their broken item and wait for a free volunteer. There's no fee, although there is a donations jar by the door. But there's one rule we're very strict about: the owner has to sit with you for the whole repair. We're not a drop-off service. The idea is that they watch, ask questions and ideally do some of the work themselves, so that next time they might be able to fix it on their own."},
+          {"speaker": "Priya", "text": "A word about safety. Anything with a plug or a battery is tested before it leaves the building, and that applies whether or not the repair was successful. Visitors sometimes ask if they need to sign a form for this. They don't; we keep a record ourselves. And if, as sometimes happens, something just can't be fixed, the owner takes it home with them. We simply haven't got the storage space to keep things. For a while we used to pass unrepairable items on to the design department at Fernhill Secondary School, so the students could take them apart, but unfortunately the school has stopped accepting them."},
+          {"speaker": "Priya", "text": "Now, one request for all of you. Please don't bring your own tools. We've had too many things go missing, and too many arguments about whose screwdriver is whose. Everything you need is in the cupboards. What I would really ask is that you get here by half past nine on session days, because setting out the tables and equipment takes at least half an hour. Oh, and the repair log is kept on paper. One of our volunteers types it up afterwards, so you don't need to worry about putting anything on the website."},
+          {"speaker": "Priya", "text": "Right, let me tell you about the different areas. The electrical table is by the windows. That's where we see the most visitors by far: lamps, toasters, hairdryers, radios. Last spring we put out an appeal for more electrical volunteers, and it worked so well that we're actually fully staffed there now."},
+          {"speaker": "Priya", "text": "Next to that is textiles: clothes, bags, curtains, that kind of thing. Sam runs that table. People often think she was a professional dressmaker, but in fact she's entirely self-taught. The exciting news there is that a local business has just donated two brand-new sewing machines, so Sam's very happy."},
+          {"speaker": "Priya", "text": "Bicycles are repaired in the yard at the back. We share that yard with the nursery next door, which runs a Saturday club on the fourth weekend of the month, so bike repairs only happen at our second-Saturday session. If anyone turns up with a bike on the fourth Saturday, please explain that to them politely."},
+          {"speaker": "Priya", "text": "Furniture is currently in the small room at the end of the corridor, which, as you'll see, is far too cramped for chairs and tables. From January it'll be in the main hall downstairs, where there's much more space."},
+          {"speaker": "Priya", "text": "And finally, computers and phones. That area has grown a lot over the past year. However, we've decided that we can no longer accept printers. They take hours, spare parts are almost impossible to find, and we were turning other people away while we struggled with them. Laptops, tablets and phones are still very welcome. OK, if there are no questions, let's start the tour."}
+        ],
+        "question_groups": [
+          {
+            "type": "multiple_choice",
+            "instructions": "Choose the correct letter, A, B or C.",
+            "title": "Fernhill Repair Café",
+            "questions": [
+              {"number": 11, "text": "Why was the repair café originally set up?", "options": [{"key": "A", "text": "to reduce the amount of waste sent to landfill"}, {"key": "B", "text": "to support families with little money"}, {"key": "C", "text": "to teach practical skills to young people"}], "answer": ["C"], "explanation": "Landfill and low-income families are benefits now, but the founders 'wanted somewhere to pass on practical skills to the next generation'."},
+              {"number": 12, "text": "What rule must visitors follow?", "options": [{"key": "A", "text": "They must stay with their item while it is repaired."}, {"key": "B", "text": "They must book a repair in advance."}, {"key": "C", "text": "They must make a donation."}], "answer": ["A"], "explanation": "There are no bookings and no fee, but 'the owner has to sit with you for the whole repair'."},
+              {"number": 13, "text": "What does Priya say about electrical safety testing?", "options": [{"key": "A", "text": "It is carried out on every electrical item before it leaves."}, {"key": "B", "text": "It is only needed when a repair has been successful."}, {"key": "C", "text": "Visitors must sign a form to confirm it has been done."}], "answer": ["A"], "explanation": "Anything with a plug or battery is tested 'whether or not the repair was successful', and no form is signed."},
+              {"number": 14, "text": "What happens to items that cannot be repaired?", "options": [{"key": "A", "text": "They are stored for spare parts."}, {"key": "B", "text": "They are given to a local school."}, {"key": "C", "text": "They are returned to their owners."}], "answer": ["C"], "explanation": "'The owner takes it home with them'; the school has stopped accepting items and there is no storage space."},
+              {"number": 15, "text": "What does Priya ask new volunteers to do?", "options": [{"key": "A", "text": "arrive early to prepare the room"}, {"key": "B", "text": "bring their own tools"}, {"key": "C", "text": "record repairs on the website"}], "answer": ["A"], "explanation": "She asks them to 'get here by half past nine' because setting out tables takes half an hour; they should not bring tools, and the log is on paper."}
+            ]
+          },
+          {
+            "type": "matching",
+            "instructions": "What does Priya say about each repair area? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 16–20.",
+            "title": "Repair areas",
+            "options": [
+              {"key": "A", "text": "It has recently received new equipment."},
+              {"key": "B", "text": "It is the area with the most visitors."},
+              {"key": "C", "text": "It will soon move to a different room."},
+              {"key": "D", "text": "It urgently needs more volunteers."},
+              {"key": "E", "text": "It only operates at one session each month."},
+              {"key": "F", "text": "It has stopped accepting a certain type of item."},
+              {"key": "G", "text": "It is run by a former professional."}
+            ],
+            "questions": [
+              {"number": 16, "text": "Electrical", "answer": ["B"], "explanation": "'That's where we see the most visitors by far'; it is now fully staffed, so D is wrong."},
+              {"number": 17, "text": "Textiles", "answer": ["A"], "explanation": "A local business 'has just donated two brand-new sewing machines'; Sam is self-taught, so G is wrong."},
+              {"number": 18, "text": "Bicycles", "answer": ["E"], "explanation": "Because the yard is shared, 'bike repairs only happen at our second-Saturday session'."},
+              {"number": 19, "text": "Furniture", "answer": ["C"], "explanation": "'From January it'll be in the main hall downstairs.'"},
+              {"number": 20, "text": "Computers and phones", "answer": ["F"], "explanation": "'We can no longer accept printers.'"}
+            ]
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Part 3",
+        "context": "Two psychology students, Lena and Marcus, discuss the draft report of their research project on background music and reading with their tutor, Dr Hale.",
+        "audio_url": null,
+        "voices": {"Dr Hale": "male", "Lena": "female", "Marcus": "male"},
+        "transcript": [
+          {"speaker": "Dr Hale", "text": "Come in, both of you. So, you've sent me the draft of your project report on background music and reading comprehension. I've had a look, and I'd like to go through it with you. But first, remind me how you ended up choosing this topic. Was it from the list I gave out?"},
+          {"speaker": "Lena", "text": "No, it was our own idea, really. Marcus and I were working on an assignment together last term and we kept arguing, because I can't concentrate without music on, and he needs complete silence."},
+          {"speaker": "Marcus", "text": "We wondered which of us was actually right, or whether it just depends on the person."},
+          {"speaker": "Dr Hale", "text": "Well, that's a good way to find a topic. I should say there's quite a lot of published research in this area already, so you won't be short of things to read. Anyway, tell me about recruiting participants. That's often the hardest part."},
+          {"speaker": "Marcus", "text": "It was. Our first plan was to email every student in the department, but the admin office said they couldn't send messages like that on our behalf."},
+          {"speaker": "Lena", "text": "So I posted a message on the first-year group chat, but we only got three replies."},
+          {"speaker": "Marcus", "text": "In the end, we asked Dr Reeves if we could speak for a couple of minutes at the start of two of her first-year lectures, and that worked really well. We got forty-two volunteers."},
+          {"speaker": "Dr Hale", "text": "Excellent. And the task itself, the reading passage and the questions. How did that go?"},
+          {"speaker": "Lena", "text": "We were worried it might be too difficult, actually, because it was quite a technical text. But nobody complained about that, and it only took about fifteen minutes."},
+          {"speaker": "Marcus", "text": "The real problem was that after the first few sessions we found out that eight people had already seen the passage. It had been used in an exam at their school."},
+          {"speaker": "Dr Hale", "text": "Ah. Did you exclude them?"},
+          {"speaker": "Marcus", "text": "Yes, we left their results out of the analysis and mentioned it in the method."},
+          {"speaker": "Dr Hale", "text": "Good. Now, your main finding was that music with lyrics lowered comprehension scores by around fifteen per cent compared with silence, while instrumental music made very little difference."},
+          {"speaker": "Lena", "text": "Yes, we were quite excited about that."},
+          {"speaker": "Dr Hale", "text": "It's a solid result, but I wouldn't describe it as surprising. It's very much in line with what other researchers have found. And before you ask, forty-two participants is perfectly adequate for a project of this size, so I wouldn't worry about that."},
+          {"speaker": "Marcus", "text": "For the discussion, we were thinking of saying something about personality. You know, whether introverts are more distracted by music than extroverts."},
+          {"speaker": "Dr Hale", "text": "The problem is that you didn't measure personality, so you can't really say anything about it. But you did ask everyone whether they normally listen to music when they study, didn't you?"},
+          {"speaker": "Lena", "text": "Yes, it was one of the questions on the consent form."},
+          {"speaker": "Dr Hale", "text": "Then that's what I'd bring into the discussion. Did the people who usually study with music cope better with the lyrics? That's worth exploring."},
+          {"speaker": "Marcus", "text": "OK, we'll do that."},
+          {"speaker": "Dr Hale", "text": "Right, let me give you my comments on each section in turn. The introduction reads well, but you make several claims about previous studies without saying where they come from. You need to back those up with proper citations."},
+          {"speaker": "Lena", "text": "OK, we can add those."},
+          {"speaker": "Dr Hale", "text": "The method is clear, but there are gaps. For example, you don't say how loud the music was, or what kind of headphones people used. Someone trying to repeat your study would need that information, so please expand that section."},
+          {"speaker": "Marcus", "text": "Fine."},
+          {"speaker": "Dr Hale", "text": "In the results, you've included all the raw data tables, with every participant's score. That makes the section very hard to follow. Keep the summary table in the main text and put the full tables at the end, as an appendix."},
+          {"speaker": "Lena", "text": "Right."},
+          {"speaker": "Dr Hale", "text": "The discussion is too long. A lot of it simply repeats the numbers from the results section, so you could cut it by a third or more. You've put the limitations before the main findings, which is a little unusual, but I'd keep that order. It works."},
+          {"speaker": "Marcus", "text": "And the abstract?"},
+          {"speaker": "Dr Hale", "text": "I left that till last, because I wanted to read everything else first. And I have to say it's excellent. It's concise and it summarises the whole project clearly. I wouldn't change a word."},
+          {"speaker": "Lena", "text": "That's a relief. Thanks, Dr Hale."}
+        ],
+        "question_groups": [
+          {
+            "type": "multiple_choice",
+            "instructions": "Choose the correct letter, A, B or C.",
+            "title": "Background music and reading comprehension project",
+            "questions": [
+              {"number": 21, "text": "Why did the students choose this topic?", "options": [{"key": "A", "text": "It appeared on a list provided by their tutor."}, {"key": "B", "text": "They had noticed that they study in different ways."}, {"key": "C", "text": "Very little research had been done on it."}], "answer": ["B"], "explanation": "Lena needs music to concentrate and Marcus 'needs complete silence'; it was not from the list, and there is 'quite a lot of published research'."},
+              {"number": 22, "text": "How did the students finally recruit most of their participants?", "options": [{"key": "A", "text": "by sending an email to the whole department"}, {"key": "B", "text": "by posting on a student group chat"}, {"key": "C", "text": "by speaking at the start of lectures"}], "answer": ["C"], "explanation": "The email was refused and the group chat produced three replies; speaking at two first-year lectures brought forty-two volunteers."},
+              {"number": 23, "text": "What problem did they have with the reading task?", "options": [{"key": "A", "text": "Some participants found the text too difficult."}, {"key": "B", "text": "Some participants were already familiar with the text."}, {"key": "C", "text": "The task took longer than expected."}], "answer": ["B"], "explanation": "'Eight people had already seen the passage' because it had been used in an exam at their school."},
+              {"number": 24, "text": "What does Dr Hale say about the finding on music with lyrics?", "options": [{"key": "A", "text": "It is unexpected."}, {"key": "B", "text": "It matches the results of earlier studies."}, {"key": "C", "text": "It is unreliable because of the number of participants."}], "answer": ["B"], "explanation": "He says 'it's very much in line with what other researchers have found' and that forty-two participants is adequate."},
+              {"number": 25, "text": "What will the students add to their discussion?", "options": [{"key": "A", "text": "a comparison of different personality types"}, {"key": "B", "text": "information about participants' usual study habits"}, {"key": "C", "text": "a description of the volume of the music"}], "answer": ["B"], "explanation": "Personality was not measured, so Dr Hale suggests using whether participants 'normally listen to music when they study'."}
+            ]
+          },
+          {
+            "type": "matching",
+            "instructions": "What comment does Dr Hale make about each section of the report? Choose FIVE answers from the box and write the correct letter, A–F, next to questions 26–30.",
+            "title": "Sections of the report",
+            "options": [
+              {"key": "A", "text": "It should be shorter."},
+              {"key": "B", "text": "It needs more detail."},
+              {"key": "C", "text": "Its contents are in the wrong order."},
+              {"key": "D", "text": "It does not need any changes."},
+              {"key": "E", "text": "It needs sources for its claims."},
+              {"key": "F", "text": "Part of it should be moved to the end of the report."}
+            ],
+            "questions": [
+              {"number": 26, "text": "Introduction", "answer": ["E"], "explanation": "It makes claims 'without saying where they come from', so it needs 'proper citations'."},
+              {"number": 27, "text": "Method", "answer": ["B"], "explanation": "It doesn't say how loud the music was or what headphones were used, so they should 'expand that section'."},
+              {"number": 28, "text": "Results", "answer": ["F"], "explanation": "The full raw data tables should go 'at the end, as an appendix'."},
+              {"number": 29, "text": "Discussion", "answer": ["A"], "explanation": "'The discussion is too long' and could be cut by a third; he says the unusual order works, so C is wrong."},
+              {"number": 30, "text": "Abstract", "answer": ["D"], "explanation": "'It's excellent... I wouldn't change a word.'"}
+            ]
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Part 4",
+        "context": "A lecturer in linguistics gives a talk about whistled languages: how they work, why they are in decline and what they reveal about the brain.",
+        "audio_url": null,
+        "voices": {"Lecturer": "male"},
+        "transcript": [
+          {"speaker": "Lecturer", "text": "Good afternoon, everyone. Last week we looked at sign languages and at how meaning can be carried without any sound at all. Today I'm turning to something at the opposite extreme: systems of communication that depend on a single, very loud sound. I'm talking about whistled languages. Linguists have now documented whistled speech in around seventy communities, from the Canary Islands to Turkey, Mexico, West Africa and parts of South-East Asia."},
+          {"speaker": "Lecturer", "text": "Let me begin with a common misunderstanding. A whistled language isn't a separate language with its own vocabulary and grammar. It's a way of transferring an ordinary spoken language into whistles. Someone using whistled Spanish, for instance, is still speaking Spanish; the sound is simply produced in a different way. And if you look at where these systems have developed, a clear pattern appears. They're found mainly in places with steep mountains or dense forest, where people need to communicate over distances but can't easily walk across to one another."},
+          {"speaker": "Lecturer", "text": "The reason is a practical one. A whistle is loud, and its energy is concentrated in a narrow range of frequencies, so it stands out against background noise such as wind or running water. A good whistler can be understood from well over a kilometre away, and in ideal conditions even further, which is many times the distance a shout will carry. The whistle also loses far less of its clarity as it travels, so the message arrives in a usable form."},
+          {"speaker": "Lecturer", "text": "The best-known example is Silbo Gomero, from the island of La Gomera in the Canaries. The island is cut by deep ravines, and for centuries whistling was the obvious way to pass on news. It was used above all by shepherds, who spent long days with their flocks on the hillsides and needed to warn each other about lost animals or a change in the weather. But it was also used to announce visitors, to call people in for meals and, I'm told, to spread a fair amount of gossip."},
+          {"speaker": "Lecturer", "text": "So how does it actually work? That depends on the type of language. Spanish, like English, isn't a tonal language, so whistlers have to represent the sounds of words themselves. Vowels are shown by differences in pitch. The sound 'i', as in 'see', is whistled with a high note, while 'o' and 'u' are much lower, and 'e' and 'a' fall somewhere in between. Consonants are harder. They can't be whistled directly, so they're heard as brief breaks between the notes, or as quick rises and falls in the melody. Listeners rely on context to fill in the gaps, much as we do when someone mumbles."},
+          {"speaker": "Lecturer", "text": "In tonal languages, such as Hmong in South-East Asia or Mazatec in Mexico, the task is in some ways simpler. In these languages, changing the tone of a word can change its meaning completely. So whistlers concentrate mainly on reproducing the tones of each word, and largely leave out the vowels and consonants. Because the tones already carry so much information, experienced listeners often find these whistled forms easier to follow."},
+          {"speaker": "Lecturer", "text": "Sadly, most whistled languages are now endangered. People tend to assume that mobile phones are to blame, and they certainly haven't helped. But on La Gomera the decline began several decades before anyone owned a mobile phone, with the building of roads. Once people could drive between villages, and once many young people had left the island to find work, there was far less need to whistle. By the 1990s, only a small number of older islanders were truly fluent."},
+          {"speaker": "Lecturer", "text": "The story does have a more hopeful ending, though. In 1999 the local government made Silbo Gomero a compulsory subject in the island's schools, so every child there now learns at least the basics. Ten years later, it was recognised by UNESCO as part of the world's intangible cultural heritage, which has brought both visitors and fresh attention."},
+          {"speaker": "Lecturer", "text": "Finally, whistled languages have caught the interest of neuroscientists. Normally, processing language relies much more heavily on the left side of the brain. But a study of whistlers in a village in northern Turkey found that when they listened to whistled Turkish, both hemispheres of the brain were involved far more equally. That raises some fascinating questions about how flexible our language system really is, and that's what we'll explore after the break."}
+        ],
+        "question_groups": [
+          {
+            "type": "gap_fill",
+            "instructions": "Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.",
+            "title": "Whistled languages",
+            "word_limit": 2,
+            "questions": [
+              {"number": 31, "text": "Whistled languages are found mainly in areas with steep mountains or dense ____", "answer": ["forest", "forests"], "explanation": "'They're found mainly in places with steep mountains or dense forest.'"},
+              {"number": 32, "text": "A good whistle carries many times further than a ____", "answer": ["shout"], "explanation": "A whistler can be understood from 'many times the distance a shout will carry'."},
+              {"number": 33, "text": "Silbo Gomero was used above all by ____ to warn each other about lost animals or the weather", "answer": ["shepherds", "shepherd"], "explanation": "'It was used above all by shepherds, who spent long days with their flocks on the hillsides.'"},
+              {"number": 34, "text": "Non-tonal languages: vowels are shown by differences in ____", "answer": ["pitch"], "explanation": "'Vowels are shown by differences in pitch.'"},
+              {"number": 35, "text": "The vowel 'i' is whistled with a ____ note", "answer": ["high"], "explanation": "'The sound \"i\", as in \"see\", is whistled with a high note', while 'o' and 'u' are lower."},
+              {"number": 36, "text": "Consonants are heard as brief ____ between the notes", "answer": ["breaks"], "explanation": "Consonants 'are heard as brief breaks between the notes, or as quick rises and falls in the melody'."},
+              {"number": 37, "text": "Tonal languages: whistlers mainly reproduce the ____ of each word", "answer": ["tones"], "explanation": "'Whistlers concentrate mainly on reproducing the tones of each word, and largely leave out the vowels and consonants.'"},
+              {"number": 38, "text": "Main cause of the decline on La Gomera: the building of ____", "answer": ["roads"], "explanation": "Mobile phones are mentioned but rejected as the main cause: 'the decline began several decades before anyone owned a mobile phone, with the building of roads'."},
+              {"number": 39, "text": "Since 1999: a compulsory subject in the island's ____", "answer": ["schools", "school"], "explanation": "'In 1999 the local government made Silbo Gomero a compulsory subject in the island's schools.'"},
+              {"number": 40, "text": "Brain research: whistled Turkish involves both ____ of the brain more equally", "answer": ["hemispheres"], "explanation": "'When they listened to whistled Turkish, both hemispheres of the brain were involved far more equally.' The left side alone is the normal pattern."}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

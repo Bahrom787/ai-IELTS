@@ -1,0 +1,42 @@
+{
+  "kind": "speaking",
+  "slug": "speaking-people",
+  "title": "People and Decisions",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Тема «Люди»: друзья, человек, который помог принять важное решение, и роль советов в жизни.",
+    "difficulty": "medium",
+    "part1": {
+      "topic": "Friends",
+      "questions": [
+        "How often do you see your friends?",
+        "What do you usually do together?",
+        "Do you prefer having a few close friends or many friends? Why?",
+        "Is it easy to make new friends as an adult?"
+      ]
+    },
+    "part2": {
+      "topic": "A helpful person",
+      "cue_card": "Describe a person who helped you make an important decision.",
+      "bullets": [
+        "who this person is",
+        "what decision you had to make",
+        "how this person helped you",
+        "and explain how you feel about the decision now"
+      ],
+      "preparation_seconds": 60,
+      "speaking_seconds": 120
+    },
+    "part3": {
+      "topic": "Advice and decision-making",
+      "questions": [
+        "Who do young people in your country usually ask for advice?",
+        "Is it better to get advice from friends or from family members? Why?",
+        "Why do some people find it difficult to make decisions?",
+        "Do you think people today have too many choices in their lives?",
+        "Should important decisions be based more on logic or on feelings?"
+      ]
+    }
+  }
+}

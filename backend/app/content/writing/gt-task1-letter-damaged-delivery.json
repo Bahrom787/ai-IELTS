@@ -1,0 +1,22 @@
+{
+  "kind": "writing",
+  "slug": "gt-task1-letter-damaged-delivery",
+  "title": "Complaint About a Damaged Delivery",
+  "module": "general",
+  "published": true,
+  "data": {
+    "description": "Официальное письмо: жалоба в службу поддержки мебельного магазина на повреждённый заказ и поведение курьера.",
+    "difficulty": "easy",
+    "task_type": 1,
+    "prompt": "You recently ordered a bookcase from a furniture company's website. When it was delivered, several parts were damaged and the delivery driver was unhelpful.\n\nWrite a letter to the customer services manager. In your letter\n\n- give details of your order\n- describe what went wrong on the day of delivery\n- explain what you would like the company to do\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "instructions": "Write at least 150 words. You do NOT need to write any addresses at the top of your letter.",
+    "min_words": 150,
+    "time_minutes": 20,
+    "visual": null,
+    "bullets": [
+      "give details of your order",
+      "describe what went wrong on the day of delivery",
+      "explain what you would like the company to do"
+    ]
+  }
+}

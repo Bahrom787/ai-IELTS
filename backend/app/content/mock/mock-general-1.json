@@ -1,0 +1,16 @@
+{
+  "kind": "mock",
+  "slug": "mock-general-1",
+  "title": "General Training Mock Exam 1",
+  "module": "general",
+  "published": true,
+  "data": {
+    "description": "Полный пробный экзамен IELTS General Training: Listening, Reading, письмо, эссе и Speaking.",
+    "difficulty": "medium",
+    "listening": "listening-test-2",
+    "reading": "general-reading-test-1",
+    "writing_task1": "gt-task1-letter-damaged-delivery",
+    "writing_task2": "task2-problem-urban-noise",
+    "speaking": "speaking-travel"
+  }
+}

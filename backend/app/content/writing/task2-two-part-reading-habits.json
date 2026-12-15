@@ -1,0 +1,18 @@
+{
+  "kind": "writing",
+  "slug": "task2-two-part-reading-habits",
+  "title": "Reading for Pleasure",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Эссе с двумя прямыми вопросами: почему взрослые редко читают книги для удовольствия и как это изменить.",
+    "difficulty": "hard",
+    "task_type": 2,
+    "prompt": "Many adults say that they now rarely read books for pleasure.\n\nWhy do you think this is the case? What could be done to encourage more people to read?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "instructions": "Write at least 250 words.",
+    "min_words": 250,
+    "time_minutes": 40,
+    "visual": null,
+    "bullets": []
+  }
+}

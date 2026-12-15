@@ -1,0 +1,281 @@
+{
+  "kind": "reading",
+  "slug": "academic-reading-test-1",
+  "title": "Academic Reading Practice Test 1",
+  "module": "academic",
+  "published": true,
+  "data": {
+    "description": "A complete IELTS-style Academic Reading test with three passages of increasing difficulty: the history of the ice house, the psychology of queues, and an opinion essay on the aims of rewilding.",
+    "difficulty": "medium",
+    "duration_minutes": 60,
+    "attribution": "Original material written for AI IELTS. All researchers and studies named in the passages are fictional.",
+    "passages": [
+      {
+        "number": 1,
+        "title": "Keeping Cool Before the Refrigerator",
+        "subtitle": "How country estates stored winter ice for use in summer",
+        "paragraphs": [
+          {"label": null, "text": "Today, few people give much thought to where the ice in their freezer comes from. It appears, reliably and cheaply, at the press of a button. For most of human history, however, cold was a seasonal resource that vanished with the arrival of spring, and keeping it into the summer required considerable effort and ingenuity. Several ancient civilisations dug pits or built thick-walled chambers to store snow and ice. In Britain and much of northern Europe, the solution that became fashionable from the seventeenth century onwards was the ice house: an insulated chamber, usually built partly underground, in which ice collected in winter could be kept for many months."},
+          {"label": null, "text": "Although ice houses varied considerably in size and appearance, most followed a similar basic design. The storage chamber was typically shaped like an egg or a cylinder and lined with brick or stone, often with double walls separated by a layer of air or rubble. Builders favoured sites on north-facing slopes or among trees, where the ground stayed cool and direct sunlight was rare. Access was usually through a narrow passage fitted with two or three doors, so that warm air could not rush in whenever someone went to collect ice. Perhaps the most important feature, however, lay at the very bottom of the chamber: a drain. Ice that sits in its own meltwater melts far more quickly than ice that is kept dry, so a well-designed drain could make the difference between a store that lasted into autumn and one that was empty by midsummer."},
+          {"label": null, "text": "Filling the ice house was a demanding task that took place during the coldest weeks of winter. Teams of estate workers cut ice from frozen lakes, ponds and canals, sometimes working through the night when temperatures were lowest. On a number of grand estates, ornamental lakes were designed partly with this purpose in mind, their shallow edges freezing quickly and providing a convenient supply. The ice was broken into small pieces, carried to the ice house and packed down as tightly as possible, since a solid mass melts more slowly than loose fragments. Layers of straw were placed between the ice and the walls to act as insulation. A well-filled store could keep ice for well over a year, although owners expected to lose a significant proportion of it to melting."},
+          {"label": null, "text": "It might be assumed that the main purpose of all this labour was to provide ice for drinks. In fact, ice taken from ponds and lakes was frequently dirty, containing leaves, mud and even small fish, and it was rarely put directly into food or drink. Instead, it was mostly used to chill things indirectly. Bottles of wine were placed in containers packed with ice; fish, meat and game were kept fresh for longer; and cooks used ice mixed with salt to set jellies and creams. Ice also had a medical role: doctors recommended it for reducing fevers and for easing swelling after injuries."},
+          {"label": null, "text": "For the families who owned them, ice houses were as much about status as practicality. Being able to offer guests a frozen dessert on a hot summer's day was a striking display of wealth, since it demonstrated that the host could afford the land, the labour and the buildings required to preserve winter into July. Some owners decorated the entrances to their ice houses with classical columns or ornamental stonework, even though the structures themselves were rarely visited by anyone except servants."},
+          {"label": null, "text": "During the nineteenth century, however, a commercial ice trade began to change the picture. Large quantities of natural ice were cut from lakes in Norway, where winters were long and reliable, and shipped across the North Sea to British ports. There it was stored in huge commercial ice wells, some capable of holding many hundreds of tonnes. This imported ice was generally cleaner than the ice collected from estate ponds, and it was available in much larger quantities. Merchants sold it to fishmongers, butchers and restaurants, and it was delivered by horse and cart to shops and private homes. For the first time, ice was within reach of people who had no estate and no ice house of their own."},
+          {"label": null, "text": "The final blow came with the development of mechanical refrigeration in the late nineteenth and early twentieth centuries. Once ice could be manufactured in factories, and later once refrigerators appeared in homes, the private ice house became unnecessary. Many were abandoned; some collapsed, while others were filled in or used to store garden tools. Ironically, a number of these cool, dark, quiet chambers have found a new purpose as roosts for bats, and conservation groups now work to protect them. Today, restored ice houses can be visited on many historic estates, where they offer a reminder of how much effort it once took simply to keep something cold."}
+        ],
+        "question_groups": [
+          {
+            "type": "true_false_not_given",
+            "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+            "title": null,
+            "options": null,
+            "word_limit": null,
+            "questions": [
+              {"number": 1, "text": "Ice houses were normally built completely above ground.", "options": null, "answer": ["FALSE"], "explanation": "Paragraph 1 describes the ice house as a chamber 'usually built partly underground'."},
+              {"number": 2, "text": "A drain was considered an essential part of a well-designed ice house.", "options": null, "answer": ["TRUE"], "explanation": "Paragraph 2: 'Perhaps the most important feature ... lay at the very bottom of the chamber: a drain.'"},
+              {"number": 3, "text": "Some lakes on large estates were created partly to provide a supply of ice.", "options": null, "answer": ["TRUE"], "explanation": "Paragraph 3: 'ornamental lakes were designed partly with this purpose in mind'."},
+              {"number": 4, "text": "Ice from estate ponds was commonly added directly to drinks.", "options": null, "answer": ["FALSE"], "explanation": "Paragraph 4: pond ice was often dirty and 'was rarely put directly into food or drink'."},
+              {"number": 5, "text": "Most ice houses were designed by professional architects.", "options": null, "answer": ["NOT GIVEN"], "explanation": "The passage mentions builders choosing sites and owners decorating entrances, but says nothing about who designed ice houses."},
+              {"number": 6, "text": "Imported ice was sold at a lower price than ice collected locally.", "options": null, "answer": ["NOT GIVEN"], "explanation": "Paragraph 6 says imported ice was cleaner and more plentiful, but no price comparison is made."}
+            ]
+          },
+          {
+            "type": "gap_fill",
+            "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+            "title": "Using and replacing the ice house",
+            "options": null,
+            "word_limit": 1,
+            "questions": [
+              {"number": 7, "text": "Workers placed layers of ____ between the ice and the walls as insulation.", "options": null, "answer": ["straw"], "explanation": "Paragraph 3: 'Layers of straw were placed between the ice and the walls to act as insulation.'"},
+              {"number": 8, "text": "Bottles of ____ were cooled in containers packed with ice.", "options": null, "answer": ["wine"], "explanation": "Paragraph 4: 'Bottles of wine were placed in containers packed with ice.'"},
+              {"number": 9, "text": "Doctors recommended ice for reducing ____ and easing swelling.", "options": null, "answer": ["fevers", "fever"], "explanation": "Paragraph 4: doctors recommended ice 'for reducing fevers and for easing swelling after injuries'."},
+              {"number": 10, "text": "Offering guests a frozen ____ in summer was a way of showing wealth.", "options": null, "answer": ["dessert", "desserts"], "explanation": "Paragraph 5: 'Being able to offer guests a frozen dessert on a hot summer's day was a striking display of wealth.'"},
+              {"number": 11, "text": "In the nineteenth century, natural ice was shipped to Britain from ____.", "options": null, "answer": ["Norway"], "explanation": "Paragraph 6: ice was 'cut from lakes in Norway ... and shipped across the North Sea to British ports'."},
+              {"number": 12, "text": "Merchants delivered ice to shops and homes by horse and ____.", "options": null, "answer": ["cart"], "explanation": "Paragraph 6: it 'was delivered by horse and cart to shops and private homes'."},
+              {"number": 13, "text": "Some abandoned ice houses are now used as roosts by ____.", "options": null, "answer": ["bats"], "explanation": "Paragraph 7: some chambers 'have found a new purpose as roosts for bats'."}
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Waiting in Line",
+        "subtitle": "What research reveals about the psychology of queues",
+        "paragraphs": [
+          {"label": "A", "text": "Most of us spend a surprising amount of our lives waiting: at supermarket checkouts, in doctors' surgeries, at airport security and on the telephone, listening to the same recorded music for the fifth time. Few experiences generate quite so much everyday irritation. Yet researchers who study queues have reached a conclusion that many businesses have been slow to accept: the frustration people feel has relatively little to do with how long they actually wait. What matters far more is how the wait feels, and that depends on a range of psychological factors that can, to a considerable degree, be managed."},
+          {"label": "B", "text": "The first of these is occupation. Time spent with nothing to do seems to pass much more slowly than time that is filled. In one experiment conducted by the psychologist Dr Annika Velde and her colleagues, participants were asked to wait in a corridor before taking part in what they believed was the real study. Half were given a short puzzle to complete; the others simply sat. Both groups waited exactly eight minutes, but when asked afterwards, those who had been given the puzzle estimated their wait to be roughly a quarter shorter than those who had not. Interestingly, the puzzle group were also more likely to say that they would volunteer for a future study, suggesting that the wait had coloured their impression of the whole experience. Waiting rooms that offer reading material, and telephone systems that provide information rather than silence, are drawing, whether consciously or not, on the same principle."},
+          {"label": "C", "text": "A second factor is uncertainty. A wait of unknown length is considerably more stressful than one whose end is in sight, because people cannot plan, cannot judge whether to stay or leave, and may begin to suspect that they have been forgotten. For this reason, many organisations now display estimated waiting times. Research suggests that such estimates reduce anxiety even when the predicted wait is long, provided they are reasonably accurate. Some theme parks and call centres go further, deliberately building a small margin into their estimates. A customer told to expect a twenty-minute wait who is served after fifteen tends to leave feeling pleased; one told to expect ten minutes who waits fifteen leaves annoyed, despite having waited exactly the same length of time."},
+          {"label": "D", "text": "Perhaps the most powerful influence of all, however, is perceived fairness. People are often far more upset by seeing someone who arrived after them being served first than by the length of the wait itself. This explains the growing popularity of the single 'snake' queue, in which customers wait in one long line and are directed to the next available counter, rather than choosing between several separate lines. In terms of the average time spent waiting, the single line offers little advantage, and in some studies it has even been marginally slower. Yet customers consistently rate it as more satisfactory, because it guarantees that nobody who arrives later can overtake them simply through luck in choosing a faster line."},
+          {"label": "E", "text": "Expectations about queuing are not universal, however. A survey of more than six thousand people across eight countries, carried out by a team led by the sociologist Dr Marco Delisle, found considerable variation in how strictly people believed the order of arrival should be respected. In some countries, numbered ticket systems were the norm, while in others, informal groups gathered around a counter were accepted without complaint. One finding was consistent across all eight countries, though: whether people tolerated someone moving ahead of them depended heavily on the reason given. A person who explained that they had a medical appointment or a train to catch was generally allowed through, whereas someone who offered no explanation provoked open hostility almost everywhere."},
+          {"label": "F", "text": "The value of whatever lies at the end of the queue also shapes how people experience the wait. Customers will tolerate much longer delays for something they regard as rare or desirable, such as tickets for a popular concert, than for something routine, such as posting a parcel. Some businesses have learned to exploit this. A number of restaurants and bakeries deliberately keep only a small number of tables, or serve customers slowly at peak times, so that a line forms on the pavement outside. The queue becomes a form of free advertising: passers-by assume that anything people are prepared to wait for must be worth having, and some of them join it."},
+          {"label": "G", "text": "Technology now promises to remove the queue altogether. Virtual queuing systems allow customers to register their place using a phone and then wander off, receiving a text message when their turn approaches. In many respects these systems are a success, freeing people to spend their waiting time as they choose. However, a study of a hospital outpatient department that introduced such a system produced an unexpected result. Although the average wait was unchanged and patients were free to leave the building, their satisfaction actually fell. When interviewed, many said that in a physical queue they could at least see their progress as the people in front of them were called; in the virtual system, the wait felt invisible and therefore endless. It seems that even when the queue itself disappears, the psychology of waiting remains."}
+        ],
+        "question_groups": [
+          {
+            "type": "matching",
+            "instructions": "Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+            "title": "List of Headings",
+            "options": [
+              {"key": "i", "text": "Why having nothing to do makes time pass slowly"},
+              {"key": "ii", "text": "The cost of queues to the wider economy"},
+              {"key": "iii", "text": "The importance of knowing how long a wait will last"},
+              {"key": "iv", "text": "A queue as a signal of quality"},
+              {"key": "v", "text": "Why the order of service matters more than speed"},
+              {"key": "vi", "text": "How different societies approach waiting"},
+              {"key": "vii", "text": "An unexpected drawback of a new solution"},
+              {"key": "viii", "text": "Training staff to calm impatient customers"},
+              {"key": "ix", "text": "How queues have changed through history"}
+            ],
+            "word_limit": null,
+            "questions": [
+              {"number": 14, "text": "Paragraph B", "options": null, "answer": ["i"], "explanation": "Paragraph B: 'Time spent with nothing to do seems to pass much more slowly than time that is filled', illustrated by the puzzle experiment."},
+              {"number": 15, "text": "Paragraph C", "options": null, "answer": ["iii"], "explanation": "Paragraph C is about uncertainty: 'a wait of unknown length is considerably more stressful' and the effect of estimated waiting times."},
+              {"number": 16, "text": "Paragraph D", "options": null, "answer": ["v"], "explanation": "Paragraph D: people are more upset by someone later 'being served first than by the length of the wait itself'."},
+              {"number": 17, "text": "Paragraph E", "options": null, "answer": ["vi"], "explanation": "Paragraph E describes 'considerable variation' in queuing norms across eight countries."},
+              {"number": 18, "text": "Paragraph F", "options": null, "answer": ["iv"], "explanation": "Paragraph F: 'The queue becomes a form of free advertising' because people assume it must be 'worth having'."},
+              {"number": 19, "text": "Paragraph G", "options": null, "answer": ["vii"], "explanation": "Paragraph G: virtual queues produced 'an unexpected result' because satisfaction 'actually fell'."}
+            ]
+          },
+          {
+            "type": "multiple_choice",
+            "instructions": "Choose the correct letter, A, B, C or D.",
+            "title": null,
+            "options": null,
+            "word_limit": null,
+            "questions": [
+              {
+                "number": 20,
+                "text": "What did Dr Velde's experiment show about the participants who were given a puzzle?",
+                "options": [
+                  {"key": "A", "text": "They waited for less time than the other group."},
+                  {"key": "B", "text": "They judged their wait to be shorter than the other group did."},
+                  {"key": "C", "text": "They were less willing to take part in future studies."},
+                  {"key": "D", "text": "They found the puzzle more stressful than waiting."}
+                ],
+                "answer": ["B"],
+                "explanation": "Paragraph B: both groups waited eight minutes, but the puzzle group 'estimated their wait to be roughly a quarter shorter'."
+              },
+              {
+                "number": 21,
+                "text": "According to paragraph C, some theme parks and call centres",
+                "options": [
+                  {"key": "A", "text": "avoid giving any estimate of waiting time."},
+                  {"key": "B", "text": "give estimates that are slightly longer than the likely wait."},
+                  {"key": "C", "text": "have found that estimates increase customer anxiety."},
+                  {"key": "D", "text": "update their estimates every few minutes."}
+                ],
+                "answer": ["B"],
+                "explanation": "Paragraph C: they go further, 'deliberately building a small margin into their estimates', so customers are served sooner than expected."
+              },
+              {
+                "number": 22,
+                "text": "What does the writer say about the single 'snake' queue?",
+                "options": [
+                  {"key": "A", "text": "It significantly reduces the average waiting time."},
+                  {"key": "B", "text": "It requires more staff than separate lines."},
+                  {"key": "C", "text": "Customers prefer it because it seems fairer."},
+                  {"key": "D", "text": "It is mainly used in countries with ticket systems."}
+                ],
+                "answer": ["C"],
+                "explanation": "Paragraph D: it offers 'little advantage' in average time, but customers rate it more highly 'because it guarantees that nobody who arrives later can overtake them'."
+              },
+              {
+                "number": 23,
+                "text": "Dr Delisle's survey found that in all eight countries",
+                "options": [
+                  {"key": "A", "text": "numbered ticket systems were the most common arrangement."},
+                  {"key": "B", "text": "people strictly respected the order of arrival."},
+                  {"key": "C", "text": "informal groups at counters caused frequent complaints."},
+                  {"key": "D", "text": "reactions to queue-jumping depended on the explanation offered."}
+                ],
+                "answer": ["D"],
+                "explanation": "Paragraph E: 'One finding was consistent across all eight countries': tolerance 'depended heavily on the reason given'."
+              }
+            ]
+          },
+          {
+            "type": "short_answer",
+            "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+            "title": null,
+            "options": null,
+            "word_limit": 2,
+            "questions": [
+              {"number": 24, "text": "According to paragraph F, which people may join a queue outside a restaurant because they assume it must be good?", "options": null, "answer": ["passers-by", "passersby", "passers by"], "explanation": "Paragraph F: 'passers-by assume that anything people are prepared to wait for must be worth having, and some of them join it'."},
+              {"number": 25, "text": "What do users of a virtual queue receive when their turn is approaching?", "options": null, "answer": ["text message", "text", "a text"], "explanation": "Paragraph G: customers wander off, 'receiving a text message when their turn approaches'."},
+              {"number": 26, "text": "In the hospital study, what did patients say they could see in a physical queue but not in the virtual system?", "options": null, "answer": ["their progress", "progress"], "explanation": "Paragraph G: in a physical queue 'they could at least see their progress'; in the virtual system the wait 'felt invisible'."}
+            ]
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Rewilding: Back to What?",
+        "subtitle": "An ecologist questions one of conservation's most popular ideas",
+        "paragraphs": [
+          {"label": "A", "text": "Over the past two decades, rewilding has moved from the margins of conservation to something close to the mainstream. Its central idea, that damaged ecosystems should be allowed, and sometimes helped, to restore themselves, has inspired projects ranging from the reintroduction of beavers to the removal of dams and the abandonment of marginal farmland. I regard this growing enthusiasm as one of the more hopeful developments in environmental thinking in recent years. Yet the movement has rarely confronted a deceptively simple question that lies at its heart: if we are rewilding, what exactly are we returning to?"},
+          {"label": "B", "text": "The difficulty is that landscapes have never been static. Since the end of the last ice age, the vegetation of any given region has changed repeatedly, first in response to climate and later in response to human activity, which has been shaping many landscapes for thousands of years. Any decision to restore a landscape to its state at a particular moment, whether before the arrival of farming or before the industrial era, therefore involves choosing a single frame from a film that has been running continuously. Ecologists sometimes refer to the 'shifting baseline': the tendency of each generation to regard the natural world it knew in childhood as the normal state of affairs, and to measure loss against that. The concept is genuinely illuminating, since it explains why gradual decline so often goes unnoticed. But it is also, I think, frequently misused, invoked to lend scientific authority to what is often simple nostalgia."},
+          {"label": "C", "text": "Consider the long-running debate over what the forests of lowland Europe looked like before large-scale farming. One school of thought holds that they were dense and largely closed; another argues that large grazing animals kept them open, creating a mosaic of woodland, scrub and grassland. Each interpretation has quite different implications for how rewilded land should be managed, and the second has become particularly popular among advocates of reintroducing large herbivores. The evidence, drawn from pollen records, fossil beetles and other sources, remains genuinely disputed. My concern is not that one side is wrong, but that in public discussion the matter is frequently presented as settled, when specialists continue to disagree."},
+          {"label": "D", "text": "Climate change adds a further complication. Even if we could establish precisely what a landscape looked like at some chosen point in the past, there is no guarantee that the same mix of species would thrive there in the decades to come. Trees that flourished in a valley five centuries ago may struggle in hotter, drier summers. To insist on recreating a historical community of plants and animals may be to look in exactly the wrong direction. A more sensible goal, in my view, would be to aim for landscapes that function well, that store water, support a wide range of life and recover from disturbance, rather than ones that resemble a picture from the past."},
+          {"label": "E", "text": "This is broadly the thinking behind what is sometimes called process-based rewilding, which focuses less on achieving a particular end state and more on allowing natural processes such as flooding, grazing, decay and regeneration to operate with minimal interference. I find this approach far more defensible than attempts to recreate a vanished landscape. But its supporters should be honest about what it involves. Natural processes are indifferent to human preferences, and the result may well be dense, thorny scrub rather than the flower-rich meadows or picturesque woodland that the public has been led to expect. A project that cannot tolerate unwelcome outcomes is not, in any meaningful sense, letting nature take its course."},
+          {"label": "F", "text": "Then there is the question of who decides. Rewilding schemes have often been initiated by landowners, charities and conservation agencies, with local communities consulted late in the process, if at all. Farmers in particular have sometimes regarded these projects as an abandonment of the working landscape that their families have maintained for generations. It is tempting for conservationists to dismiss such objections as mere resistance to change, but I believe this would be a mistake. Almost every landscape in Europe is as much a cultural creation as a natural one, and the knowledge, traditions and livelihoods bound up with it are legitimate considerations, not obstacles to be managed."},
+          {"label": "G", "text": "Finally, there is the problem of measuring success. Many projects report their achievements largely in terms of the number of species recorded on a site, partly because such counts are relatively cheap and simple to carry out. Yet a rising species count can be misleading: it may reflect the arrival of common, adaptable species while rarer ones continue to decline, or simply an increase in the effort put into recording. If rewilding is genuinely about restoring natural processes, then it is those processes, such as how often a river floods its banks or how quickly dead wood is broken down, that ought to be monitored."},
+          {"label": "H", "text": "None of this is an argument against rewilding. It is an argument for clarity about what it is. Rewilding is not, and never could be, a scientific return to some authentic original state, because no such single state exists. It is a choice, made in the present, about what kind of relationship between people and the rest of the natural world we wish to encourage. The most convincing projects I have encountered are those that acknowledge this openly, explaining the values behind their decisions rather than hiding them behind an appeal to how things used to be."}
+        ],
+        "question_groups": [
+          {
+            "type": "yes_no_not_given",
+            "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+            "title": null,
+            "options": null,
+            "word_limit": null,
+            "questions": [
+              {"number": 27, "text": "The increasing interest in rewilding is a positive development.", "options": null, "answer": ["YES"], "explanation": "Paragraph A: 'I regard this growing enthusiasm as one of the more hopeful developments in environmental thinking.'"},
+              {"number": 28, "text": "The idea of the 'shifting baseline' is of little use in understanding environmental change.", "options": null, "answer": ["NO"], "explanation": "Paragraph B: 'The concept is genuinely illuminating, since it explains why gradual decline so often goes unnoticed.'"},
+              {"number": 29, "text": "The public is often given the impression that the debate about Europe's ancient forests has been resolved.", "options": null, "answer": ["YES"], "explanation": "Paragraph C: 'in public discussion the matter is frequently presented as settled, when specialists continue to disagree'."},
+              {"number": 30, "text": "Rewilding projects deserve more government funding than they currently receive.", "options": null, "answer": ["NOT GIVEN"], "explanation": "The writer never discusses how rewilding is or should be funded."},
+              {"number": 31, "text": "Process-based rewilding can be relied upon to produce the kind of landscape the public expects.", "options": null, "answer": ["NO"], "explanation": "Paragraph E: the result 'may well be dense, thorny scrub rather than the flower-rich meadows ... that the public has been led to expect'."},
+              {"number": 32, "text": "Large predators should be included in most rewilding schemes.", "options": null, "answer": ["NOT GIVEN"], "explanation": "The passage mentions beavers and large herbivores, but the writer gives no view on reintroducing predators."}
+            ]
+          },
+          {
+            "type": "multiple_choice",
+            "instructions": "Choose the correct letter, A, B, C or D.",
+            "title": null,
+            "options": null,
+            "word_limit": null,
+            "questions": [
+              {
+                "number": 33,
+                "text": "In paragraph B, the writer explains the 'shifting baseline' in order to show that",
+                "options": [
+                  {"key": "A", "text": "scientists agree on the best date to restore landscapes to."},
+                  {"key": "B", "text": "people's sense of what is natural depends on their own experience."},
+                  {"key": "C", "text": "landscapes have changed very little since the last ice age."},
+                  {"key": "D", "text": "nostalgia is a reliable guide for conservation decisions."}
+                ],
+                "answer": ["B"],
+                "explanation": "Paragraph B: the shifting baseline is 'the tendency of each generation to regard the natural world it knew in childhood as the normal state of affairs'."
+              },
+              {
+                "number": 34,
+                "text": "What point does the writer make about climate change in paragraph D?",
+                "options": [
+                  {"key": "A", "text": "It makes past conditions an unreliable target for restoration."},
+                  {"key": "B", "text": "It will make rewilding happen more quickly."},
+                  {"key": "C", "text": "Its effects on woodland have been exaggerated."},
+                  {"key": "D", "text": "It can be reversed by recreating historical habitats."}
+                ],
+                "answer": ["A"],
+                "explanation": "Paragraph D: 'there is no guarantee that the same mix of species would thrive there', so recreating the past 'may be to look in exactly the wrong direction'."
+              },
+              {
+                "number": 35,
+                "text": "In paragraph F, the writer suggests that farmers who oppose rewilding",
+                "options": [
+                  {"key": "A", "text": "should be consulted only once plans have been agreed."},
+                  {"key": "B", "text": "are generally hostile to all forms of conservation."},
+                  {"key": "C", "text": "raise concerns that deserve to be taken seriously."},
+                  {"key": "D", "text": "have little knowledge of how landscapes are managed."}
+                ],
+                "answer": ["C"],
+                "explanation": "Paragraph F: dismissing their objections 'would be a mistake'; their knowledge and livelihoods 'are legitimate considerations'."
+              },
+              {
+                "number": 36,
+                "text": "According to paragraph G, why do many projects measure success by counting species?",
+                "options": [
+                  {"key": "A", "text": "The counts are inexpensive and easy to carry out."},
+                  {"key": "B", "text": "The counts reveal the decline of rare species."},
+                  {"key": "C", "text": "The counts measure natural processes directly."},
+                  {"key": "D", "text": "The counts are required by conservation agencies."}
+                ],
+                "answer": ["A"],
+                "explanation": "Paragraph G: projects use species counts 'partly because such counts are relatively cheap and simple to carry out'."
+              }
+            ]
+          },
+          {
+            "type": "matching",
+            "instructions": "Complete each sentence with the correct ending, A–F, from the box below. There are more endings than sentences.",
+            "title": "Sentence endings",
+            "options": [
+              {"key": "A", "text": "overlooks the cultural value of most European landscapes."},
+              {"key": "B", "text": "depends on reintroducing large predators."},
+              {"key": "C", "text": "involves a choice that is to some extent arbitrary."},
+              {"key": "D", "text": "has become less popular in recent years."},
+              {"key": "E", "text": "requires people to accept outcomes they may not like."},
+              {"key": "F", "text": "make the values behind their decisions clear."}
+            ],
+            "word_limit": null,
+            "questions": [
+              {"number": 37, "text": "Selecting one moment in the past as the target for restoration", "options": null, "answer": ["C"], "explanation": "Paragraph B: choosing a particular moment means 'choosing a single frame from a film that has been running continuously'."},
+              {"number": 38, "text": "Process-based rewilding", "options": null, "answer": ["E"], "explanation": "Paragraph E: 'A project that cannot tolerate unwelcome outcomes is not ... letting nature take its course.'"},
+              {"number": 39, "text": "Treating farmers' objections as mere resistance to change", "options": null, "answer": ["A"], "explanation": "Paragraph F: this would be a mistake because 'almost every landscape in Europe is as much a cultural creation as a natural one'."},
+              {"number": 40, "text": "The most convincing rewilding projects", "options": null, "answer": ["F"], "explanation": "Paragraph H: the best projects acknowledge this openly, 'explaining the values behind their decisions'."}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

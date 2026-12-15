@@ -1,0 +1,22 @@
+{
+  "kind": "writing",
+  "slug": "gt-task1-letter-borrowed-camera",
+  "title": "Apology for a Damaged Camera",
+  "module": "general",
+  "published": true,
+  "data": {
+    "description": "Неофициальное письмо другу с извинениями за повреждённый фотоаппарат, взятый на время.",
+    "difficulty": "easy",
+    "task_type": 1,
+    "prompt": "Last month a friend lent you an expensive camera to take on holiday. Unfortunately, the camera was damaged while you were away.\n\nWrite a letter to your friend. In your letter\n\n- explain how the camera was damaged\n- say what you have done about it so far\n- suggest how you could put things right\n\nBegin your letter as follows:\n\nDear Sam,",
+    "instructions": "Write at least 150 words. You do NOT need to write any addresses at the top of your letter.",
+    "min_words": 150,
+    "time_minutes": 20,
+    "visual": null,
+    "bullets": [
+      "explain how the camera was damaged",
+      "say what you have done about it so far",
+      "suggest how you could put things right"
+    ]
+  }
+}

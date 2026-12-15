@@ -1,0 +1,18 @@
+{
+  "kind": "writing",
+  "slug": "task2-problem-urban-noise",
+  "title": "Noise in Cities",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Эссе «проблема и решение»: последствия роста уровня шума в городах и способы его снижения.",
+    "difficulty": "medium",
+    "task_type": 2,
+    "prompt": "In many cities, noise from traffic, construction and nightlife has increased considerably in recent decades.\n\nWhat problems does this cause for people who live in cities? What measures could be taken to reduce it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "instructions": "Write at least 250 words.",
+    "min_words": 250,
+    "time_minutes": 40,
+    "visual": null,
+    "bullets": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "writing",
+  "slug": "task2-discussion-university-fees",
+  "title": "Who Should Pay for University?",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Эссе-дискуссия: должно ли высшее образование быть бесплатным или студенты должны оплачивать учёбу сами.",
+    "difficulty": "medium",
+    "task_type": 2,
+    "prompt": "Some people think that university education should be free for every student, while others believe that students should pay for their own studies.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "instructions": "Write at least 250 words.",
+    "min_words": 250,
+    "time_minutes": 40,
+    "visual": null,
+    "bullets": []
+  }
+}

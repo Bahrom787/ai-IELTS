@@ -1,0 +1,22 @@
+{
+  "kind": "writing",
+  "slug": "gt-task1-letter-training-course",
+  "title": "Request for Time Off for a Course",
+  "module": "general",
+  "published": true,
+  "data": {
+    "description": "Полуофициальное письмо руководителю с просьбой отпустить на короткий профессиональный курс.",
+    "difficulty": "medium",
+    "task_type": 1,
+    "prompt": "You have found a short training course that you believe would help you in your job. The course takes place during working hours.\n\nWrite a letter to your manager. In your letter\n\n- describe the course you would like to attend\n- explain how it would benefit your work\n- suggest how your duties could be covered while you are away\n\nBegin your letter as follows:\n\nDear Ms Patel,",
+    "instructions": "Write at least 150 words. You do NOT need to write any addresses at the top of your letter.",
+    "min_words": 150,
+    "time_minutes": 20,
+    "visual": null,
+    "bullets": [
+      "describe the course you would like to attend",
+      "explain how it would benefit your work",
+      "suggest how your duties could be covered while you are away"
+    ]
+  }
+}

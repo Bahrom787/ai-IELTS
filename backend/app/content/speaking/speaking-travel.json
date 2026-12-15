@@ -1,0 +1,42 @@
+{
+  "kind": "speaking",
+  "slug": "speaking-travel",
+  "title": "Journeys and Travel",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Тема «Путешествия»: общественный транспорт, запоминающаяся поездка и развитие туризма.",
+    "difficulty": "medium",
+    "part1": {
+      "topic": "Public transport",
+      "questions": [
+        "What kinds of public transport are there where you live?",
+        "How often do you use public transport?",
+        "Do you prefer travelling by bus or by train? Why?",
+        "Has public transport in your area improved in recent years?"
+      ]
+    },
+    "part2": {
+      "topic": "A long journey",
+      "cue_card": "Describe a journey you remember well that took longer than you expected.",
+      "bullets": [
+        "where you were going and why",
+        "how you travelled",
+        "what caused the delay",
+        "and explain how you felt during the journey"
+      ],
+      "preparation_seconds": 60,
+      "speaking_seconds": 120
+    },
+    "part3": {
+      "topic": "Travel and tourism",
+      "questions": [
+        "Why do you think so many people enjoy travelling to other countries?",
+        "What are the benefits of tourism for a local community?",
+        "Can tourism cause problems for the places people visit? In what ways?",
+        "How do you think the way people travel will change in the next few decades?",
+        "Should governments invest more in trains than in roads? Why?"
+      ]
+    }
+  }
+}

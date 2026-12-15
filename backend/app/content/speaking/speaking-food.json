@@ -1,0 +1,42 @@
+{
+  "kind": "speaking",
+  "slug": "speaking-food",
+  "title": "Food and Meals",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Тема «Еда»: приготовление пищи, особенная совместная трапеза и изменения в пищевых привычках.",
+    "difficulty": "easy",
+    "part1": {
+      "topic": "Cooking",
+      "questions": [
+        "Do you enjoy cooking? Why or why not?",
+        "Who usually cooks in your home?",
+        "What was the last meal you cooked yourself?",
+        "Would you like to take a cooking class one day?"
+      ]
+    },
+    "part2": {
+      "topic": "A special meal",
+      "cue_card": "Describe a meal you shared with other people that was special to you.",
+      "bullets": [
+        "where and when you had the meal",
+        "who you were with",
+        "what you ate",
+        "and explain why this meal was special"
+      ],
+      "preparation_seconds": 60,
+      "speaking_seconds": 120
+    },
+    "part3": {
+      "topic": "Food culture",
+      "questions": [
+        "Why is sharing meals important in many cultures?",
+        "How have people's eating habits changed in your country in recent years?",
+        "Do you think fast food should be more strictly controlled? Why?",
+        "Why are traditional dishes less popular with some young people?",
+        "Should schools teach children about healthy eating?"
+      ]
+    }
+  }
+}

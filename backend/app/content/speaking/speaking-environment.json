@@ -1,0 +1,43 @@
+{
+  "kind": "speaking",
+  "slug": "speaking-environment",
+  "title": "Nature and the Environment",
+  "module": "both",
+  "published": true,
+  "data": {
+    "description": "Тема «Окружающая среда»: погода, личный вклад в защиту природы и экологическая ответственность.",
+    "difficulty": "hard",
+    "part1": {
+      "topic": "Weather",
+      "questions": [
+        "What is the weather usually like where you live?",
+        "What kind of weather do you like most? Why?",
+        "Does the weather affect your mood?",
+        "Do you check the weather forecast regularly?",
+        "Has the weather in your area changed since you were a child?"
+      ]
+    },
+    "part2": {
+      "topic": "Helping the environment",
+      "cue_card": "Describe a time when you did something to help the environment.",
+      "bullets": [
+        "what you did",
+        "when and where you did it",
+        "who you did it with",
+        "and explain why you decided to do it"
+      ],
+      "preparation_seconds": 60,
+      "speaking_seconds": 120
+    },
+    "part3": {
+      "topic": "Environmental responsibility",
+      "questions": [
+        "Who should be most responsible for protecting the environment: individuals, companies or governments?",
+        "Why do some people not care about environmental problems?",
+        "How can young people be encouraged to protect nature?",
+        "Do you think environmental laws should be stricter? Why or why not?",
+        "Is it possible for a country to grow economically without harming the environment?"
+      ]
+    }
+  }
+}

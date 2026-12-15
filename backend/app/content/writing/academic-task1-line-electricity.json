@@ -1,0 +1,71 @@
+{
+  "kind": "writing",
+  "slug": "academic-task1-line-electricity",
+  "title": "Sources of Electricity, 1990–2020",
+  "module": "academic",
+  "published": true,
+  "data": {
+    "description": "Линейный график: доля электроэнергии из угля, природного газа и возобновляемых источников в одной европейской стране за 1990–2020 годы.",
+    "difficulty": "medium",
+    "task_type": 1,
+    "prompt": "The line graph below shows the proportion of electricity generated from coal, natural gas and renewable sources in one European country between 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "instructions": "Write at least 150 words.",
+    "min_words": 150,
+    "time_minutes": 20,
+    "visual": {
+      "kind": "line",
+      "title": "Share of electricity generation by source, 1990–2020",
+      "x_label": "Year",
+      "y_label": "Percentage of total generation",
+      "unit": "%",
+      "categories": [
+        "1990",
+        "1995",
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Coal",
+          "values": [
+            62,
+            58,
+            49,
+            41,
+            33,
+            19,
+            6
+          ]
+        },
+        {
+          "name": "Natural gas",
+          "values": [
+            18,
+            24,
+            32,
+            38,
+            40,
+            42,
+            37
+          ]
+        },
+        {
+          "name": "Renewables",
+          "values": [
+            3,
+            4,
+            6,
+            9,
+            15,
+            28,
+            44
+          ]
+        }
+      ]
+    },
+    "bullets": []
+  }
+}

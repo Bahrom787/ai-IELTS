@@ -1,0 +1,45 @@
+{
+  "kind": "writing",
+  "slug": "academic-task1-pie-waste",
+  "title": "Household Waste in a British City",
+  "module": "academic",
+  "published": true,
+  "data": {
+    "description": "Круговая диаграмма: состав бытовых отходов, собранных в британском городе в 2022 году.",
+    "difficulty": "easy",
+    "task_type": 1,
+    "prompt": "The pie chart below shows the composition of household waste collected in a British city in 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "instructions": "Write at least 150 words.",
+    "min_words": 150,
+    "time_minutes": 20,
+    "visual": {
+      "kind": "pie",
+      "title": "Composition of household waste, 2022",
+      "x_label": null,
+      "y_label": null,
+      "unit": "%",
+      "categories": [
+        "Food and garden waste",
+        "Paper and card",
+        "Plastics",
+        "Glass",
+        "Metals",
+        "Other materials"
+      ],
+      "series": [
+        {
+          "name": "Share of total waste",
+          "values": [
+            34,
+            21,
+            16,
+            9,
+            6,
+            14
+          ]
+        }
+      ]
+    },
+    "bullets": []
+  }
+}

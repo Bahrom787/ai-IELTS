@@ -1,3 +1,11 @@
+import uuid
+from datetime import UTC, datetime, timedelta
+
+from sqlalchemy import update
+
+from app.db import SessionLocal
+from app.models import Attempt
+
 from .conftest import first, parse_sse
 
 
@@ -48,11 +56,26 @@ async def test_progress_summary(client, content):
     p = (await client.get("/api/progress/summary")).json()
     assert p["skills"]["listening"]["attempts"] == 1 and p["skills"]["listening"]["latest_band"] is not None
     assert p["overall_estimate"] == p["skills"]["listening"]["latest_band"]
-    assert p["study_minutes"] == 30 and p["streak_days"] == 1 and p["total_attempts"] == 1
+    assert p["study_minutes"] == 30 and p["study_days"] == 1 and p["total_attempts"] == 1
     assert p["timeline"][0]["attempt_id"] == a["id"] and p["activity"][-1]["attempts"] == 1
     assert p["vocabulary"] == {"total": 1, "due": 1, "mastered": 0}
     assert any(w["skill"] == "listening" and "цель 8" in w["note"] for w in p["weak_areas"])
 
+
+
+async def test_study_days_do_not_drop_after_a_break(client, content):
+    """Days of practice are a plain total: there is no streak that a missed day resets."""
+    test = await first(client, "listening")
+    for days_ago in (20, 19, 5):
+        a = (await client.post("/api/attempts", json={"kind": "listening", "content_id": test["id"]})).json()
+        await client.post(f"/api/attempts/{a['id']}/submit", json={"answers": {"1": "x"}, "time_spent_seconds": 600})
+        async with SessionLocal() as db:
+            await db.execute(update(Attempt).where(Attempt.id == uuid.UUID(a["id"])).values(
+                submitted_at=datetime.now(UTC) - timedelta(days=days_ago)))
+            await db.commit()
+    p = (await client.get("/api/progress/summary")).json()
+    assert p["study_days"] == 3 and "streak_days" not in p
+    assert [d["attempts"] for d in p["activity"]].count(1) == 3
 
 async def test_rule_study_plan(client):
     assert (await client.get("/api/study-plan")).json() is None

@@ -6,7 +6,6 @@ import {
   CalendarClock,
   ChartLine,
   ClipboardList,
-  Flame,
   GraduationCap,
   History,
   Layers,
@@ -33,7 +32,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { Skeleton } from "@/components/ui/skeleton";
-import { ATTEMPT_FORMS, CARD_FORMS, countLabel, DAY_FORMS, daysUntil, describeCountdown, formatMinutes, greeting, pluralRu } from "@/lib/study/dates";
+import { ATTEMPT_FORMS, CARD_FORMS, countLabel, daysUntil, describeCountdown, formatMinutes, greeting, pluralRu } from "@/lib/study/dates";
 import { planProgress, upcomingTasks } from "@/lib/study/plan";
 import { bandGap, SKILLS } from "@/lib/study/progress";
 import { useApiData } from "@/lib/study/use-api-data";
@@ -103,8 +102,8 @@ function HeroCard({ user, summary }: { user: User; summary: ProgressSummary | un
               {user.exam_date && days != null && days >= 0 && <span className="text-primary-foreground/70">· {formatDate(user.exam_date, { day: "numeric", month: "long" })}</span>}
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 backdrop-blur">
-              <Flame className="size-4" />
-              {summary ? `Серия: ${countLabel(summary.streak_days, DAY_FORMS)}` : "Серия: —"}
+              <CalendarCheck className="size-4" />
+              {summary ? `Учебных дней: ${summary.study_days}` : "Учебных дней: —"}
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 backdrop-blur">
               {user.exam_type === "academic" ? "Academic" : "General Training"}

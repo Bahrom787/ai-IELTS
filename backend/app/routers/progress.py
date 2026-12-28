@@ -27,14 +27,6 @@ SPEAKING_CRIT_RU = {
 }
 
 
-def _streak(days: set[date], today: date) -> int:
-    start = today if today in days else today - timedelta(days=1)
-    n = 0
-    while start - timedelta(days=n) in days:
-        n += 1
-    return n
-
-
 def _weakest_criterion(attempt: Attempt, names: dict) -> str | None:
     crit = (attempt.result or {}).get("criteria") or {}
     scored = [(v.get("band", 0), k) for k, v in crit.items() if k in names and isinstance(v, dict)]
@@ -102,7 +94,8 @@ async def summary(user: User = Depends(get_current_user), db: AsyncSession = Dep
         "target_band": target,
         "total_attempts": len([a for a in attempts if a.kind in SKILLS and a.submitted_at]),
         "study_minutes": round(sum((a.time_spent_seconds or 0) for a in attempts if a.kind in SKILLS and a.submitted_at) / 60),
-        "streak_days": _streak(set(by_day), today),
+        # All days with practice, not days in a row: a day off takes nothing away.
+        "study_days": len(by_day),
         "timeline": [
             {"date": (a.submitted_at or a.started_at).isoformat(), "kind": a.kind, "band": a.band, "attempt_id": str(a.id)}
             for a in sorted(done, key=lambda a: a.submitted_at or a.started_at)

@@ -1,6 +1,6 @@
 "use client";
 
-import { AlertTriangle, BookMarked, CalendarDays, ChartLine, Clock, Flame, Layers, Target, Trophy } from "lucide-react";
+import { AlertTriangle, BookMarked, CalendarCheck, CalendarDays, ChartLine, Clock, Layers, Target, Trophy } from "lucide-react";
 import Link from "next/link";
 import * as React from "react";
 
@@ -110,7 +110,7 @@ export function ProgressView() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <StatCard icon={Trophy} label="Общая оценка" value={formatBand(data.overall_estimate)} hint="приблизительная, не официальная" />
             <StatCard icon={Target} label="Цель" value={formatBand(data.target_band)} tone="amber" hint={data.target_band == null ? <Link href="/settings" className="text-primary hover:underline">Указать в настройках</Link> : "целевой Overall Band"} />
-            <StatCard icon={Flame} label="Серия" value={countLabel(data.streak_days, DAY_FORMS)} tone="pink" hint="дней занятий подряд" />
+            <StatCard icon={CalendarCheck} label="Учебные дни" value={countLabel(data.study_days, DAY_FORMS)} tone="pink" hint="всего, когда вы занимались" />
             <StatCard icon={Clock} label="Время занятий" value={formatMinutes(data.study_minutes)} tone="teal" hint={`${data.total_attempts} попыток всего`} />
           </div>
 

@@ -1,4 +1,4 @@
-import { CalendarClock, Flame, GraduationCap, Layers } from "lucide-react";
+import { CalendarCheck, CalendarClock, GraduationCap, Layers } from "lucide-react";
 
 const SKILLS = [
   { name: "Listening", band: 7.0, color: "var(--chart-2)" },
@@ -70,11 +70,11 @@ export function HeroVisual() {
 
       <div className="absolute -left-4 top-8 hidden items-center gap-2.5 rounded-2xl border bg-card px-3.5 py-2.5 shadow-xl sm:flex lg:-left-10">
         <span className="grid size-8 place-items-center rounded-xl bg-highlight/25 text-highlight-foreground dark:text-highlight">
-          <Flame className="size-4" />
+          <CalendarCheck className="size-4" />
         </span>
         <div className="text-xs">
-          <div className="font-semibold">12 дней подряд</div>
-          <div className="text-muted-foreground">серия занятий</div>
+          <div className="font-semibold">12 дней занятий</div>
+          <div className="text-muted-foreground">за последний месяц</div>
         </div>
       </div>
 

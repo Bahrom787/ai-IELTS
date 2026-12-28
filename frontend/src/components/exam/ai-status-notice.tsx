@@ -15,7 +15,7 @@ export function useAiStatus() {
 }
 
 /** Warning shown before writing/speaking when the AI evaluator is not configured. */
-export function AiStatusNotice({ what = "текст", className }: { what?: string; className?: string }) {
+export function AiStatusNotice({ what = "текст", className, speech = false }: { what?: string; className?: string; speech?: boolean }) {
   const { status } = useAiStatus();
   if (!status) return null;
   if (!status.configured) {
@@ -28,6 +28,15 @@ export function AiStatusNotice({ what = "текст", className }: { what?: stri
           результатов.
           {status.error && <span className="mt-1 block text-xs text-muted-foreground">{status.error}</span>}
         </AlertDescription>
+      </Alert>
+    );
+  }
+  if (speech && status.audio_error) {
+    return (
+      <Alert variant="warning" className={className}>
+        <TriangleAlert />
+        <AlertTitle>Распознавание речи не работает</AlertTitle>
+        <AlertDescription>{status.audio_error}</AlertDescription>
       </Alert>
     );
   }

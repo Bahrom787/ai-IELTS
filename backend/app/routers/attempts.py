@@ -241,8 +241,8 @@ async def speaking_audio(
     fmt = _audio_format(data)
     if fmt is None:
         raise HTTPException(415, "Нужен файл WAV или MP3")
-    if not ai.is_configured():
-        raise HTTPException(503, ai.status()["error"])
+    if problem := ai.audio_problem():
+        raise HTTPException(503, problem)
     limit_ai(user)
     duration = max(0.0, min(float(duration_seconds), 600.0))
     await db.commit()  # release the read transaction while the model works

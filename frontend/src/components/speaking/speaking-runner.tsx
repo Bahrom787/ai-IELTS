@@ -258,7 +258,7 @@ export function SpeakingRunner({
               <AlertDescription>Нажмите «Повторить» рядом с вопросом в списке. Можно завершить и без них, но оценка будет менее точной.</AlertDescription>
             </Alert>
           )}
-          <AiStatusNotice what="записи" />
+          <AiStatusNotice what="записи" speech />
           <Button size="lg" onClick={() => void submit()} disabled={submitting || pending > 0 || answered === 0}>
             {submitting ? <Loader2 className="animate-spin" /> : <Send />}
             Завершить и получить оценку

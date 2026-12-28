@@ -135,7 +135,7 @@ export function SpeakingScreen() {
           Так голос экзаменатора не попадёт в запись. Лимиты: Part 1 — до 45 секунд на ответ, Part 2 — минута на подготовку и до 2 минут речи, Part 3 — до 60 секунд.
         </AlertDescription>
       </Alert>
-      <AiStatusNotice what="записи" />
+      <AiStatusNotice what="записи" speech />
     </ExamIntro>
   );
 }

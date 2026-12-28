@@ -249,6 +249,14 @@ function AIStatusCard() {
               </Badge>
             )}
             <dl className="grid gap-2">
+              {data.provider && (
+                <div className="flex items-center justify-between gap-3">
+                  <dt className="text-muted-foreground">Где работает</dt>
+                  <dd className="truncate text-xs">
+                    {data.provider}, {data.local ? "без интернета" : "в интернете"}
+                  </dd>
+                </div>
+              )}
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted-foreground">Текстовая модель</dt>
                 <dd className="truncate font-mono text-xs">{data.text_model || "—"}</dd>
@@ -259,6 +267,7 @@ function AIStatusCard() {
               </div>
             </dl>
             {data.error && <p className="rounded-lg bg-destructive/5 p-2.5 text-xs text-destructive">{data.error}</p>}
+            {!data.error && data.audio_error && <p className="rounded-lg bg-muted p-2.5 text-xs text-muted-foreground">{data.audio_error}</p>}
             <p className="text-xs leading-relaxed text-muted-foreground">
               {data.configured
                 ? "Проверка Writing и Speaking, чат с преподавателем, объяснение слов и ИИ-план работают. Оценки ИИ приблизительные."

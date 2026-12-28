@@ -357,7 +357,7 @@ export interface ProgressSummary {
   target_band: number | null;
   total_attempts: number;
   study_minutes: number;
-  streak_days: number;
+  study_days: number; // all days with practice, not days in a row
   timeline: { date: string; kind: Skill; band: number; attempt_id: string }[]; // oldest first
   activity: { date: string; minutes: number; attempts: number }[]; // last 30 days, oldest first
   weak_areas: { skill: Skill; note: string }[];

@@ -1,5 +1,5 @@
 from functools import lru_cache
-from typing import Annotated
+from typing import Annotated, Literal
 
 from pydantic import Field, field_validator, model_validator
 from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
@@ -35,6 +35,16 @@ class Settings(BaseSettings):
     # Audio-capable model for speech recognition (must accept `input_audio`).
     openrouter_audio_model: str = "google/gemini-2.5-flash"
     openrouter_site_url: str = "http://localhost:3000"
+    # Where text answers come from: openrouter, lmstudio, magnitude, ollama or another kind known to ai_core.
+    ai_provider: str = "openrouter"
+    ai_base_url: str = ""  # empty: the usual address of that program
+    ai_model: str = ""  # empty: the model that is loaded in the local program
+    ai_api_key: str = ""  # not for OpenRouter, which has its own
+    ai_local_host: str = "127.0.0.1"  # docker-compose sets host.docker.internal
+    # Recordings are recognised by OPENROUTER_AUDIO_MODEL. With a local AI_PROVIDER they leave the
+    # computer only when this is set to "openrouter".
+    ai_audio_provider: Literal["", "openrouter"] = ""
+    ai_daily_tokens_per_user: int = 0  # paid services only; 0: no limit
     ai_request_timeout: float = 120.0
     ai_rate_limit_per_minute: int = 20
 

@@ -15,7 +15,7 @@ export function AIStatusAlert({ feature = "ИИ-функции" }: { feature?: s
       <Sparkles />
       <AlertTitle>ИИ сейчас недоступен</AlertTitle>
       <AlertDescription>
-        {feature} не будут работать, пока администратор не настроит подключение к OpenRouter.
+        {feature} не будут работать, пока администратор не настроит подключение к ИИ.
         {data.error ? <span className="text-xs opacity-80">Подробности: {data.error}</span> : null}
       </AlertDescription>
     </Alert>

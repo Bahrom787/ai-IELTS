@@ -29,6 +29,10 @@ services:
       ENVIRONMENT: ${ENVIRONMENT:-production}
       DATABASE_URL: postgresql+asyncpg://ielts:${POSTGRES_PASSWORD}@postgres:5432/ielts
       MEDIA_DIR: /app/media
+      # LM Studio, Magnitude or Ollama on the computer that runs Docker.
+      AI_LOCAL_HOST: host.docker.internal
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     volumes:
       - media:/app/media
     depends_on:

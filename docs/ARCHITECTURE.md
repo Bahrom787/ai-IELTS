@@ -3,7 +3,7 @@
 ```
 Браузер ──► Next.js (frontend, :3000) ──/api/*──► FastAPI (backend, :8000) ──► PostgreSQL
                                                          │
-                                                         └──► OpenRouter (текстовая и аудио-модель)
+                                                         └──► ai_core ──► OpenRouter или LM Studio / Magnitude / Ollama
 ```
 
 - Браузер общается только с Next.js. Маршрут `src/app/api/[...path]/route.ts` проксирует `/api/*` на FastAPI
@@ -20,7 +20,8 @@
 | `security.py` | Хеширование паролей (bcrypt), JWT, текущий пользователь, ограничение частоты запросов. |
 | `services/content.py` | Загрузка материалов из `content/*/*.json`, публичное представление без ответов, сводки. |
 | `services/scoring.py` | Проверка ответов Listening/Reading, таблицы перевода в band, округление IELTS. |
-| `services/ai.py` | Вызовы OpenRouter: обычные, JSON, стриминг, распознавание речи (`input_audio`), журнал `ai_usage`. |
+| `services/ai.py` | Выбор провайдера, обычные ответы, JSON, стриминг, распознавание речи, дневной лимит, журнал `ai_usage`. |
+| `ai_core/` | Копия общей библиотеки: запросы к моделям, ошибки, контекст, очередь, фильтр секретов. Не править. |
 | `services/evaluation.py` | Промпты и сборка результата для Writing и Speaking (критерии, ошибки, статистика). |
 | `services/attempts.py` | Фоновая оценка ИИ, итог пробного экзамена, восстановление «зависших» оценок после перезапуска. |
 | `services/planner.py` | План подготовки: по правилам и с помощью ИИ. |

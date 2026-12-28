@@ -120,8 +120,6 @@ async def ai_plan(*, user_id: uuid.UUID, target_band: float, exam_date: date | N
         f"Study time: {hours_per_week} hours per week. Focus skills: {', '.join(focus_skills) or 'none chosen'}.\n"
         f"Latest estimated bands on the platform: {bands}. Native language: {native_language or 'unknown'}."
     )
-    from ..config import get_settings
-
     data = await ai.complete_json(
         [{"role": "system", "content": system}, {"role": "user", "content": user_msg}], feature="plan", user_id=user_id, temperature=0.4, max_tokens=6000
     )
@@ -147,4 +145,4 @@ async def ai_plan(*, user_id: uuid.UUID, target_band: float, exam_date: date | N
     if not weeks or not any(w["tasks"] for w in weeks):
         raise ai.AIError("Модель вернула пустой план. Попробуйте ещё раз.")
     tips = [str(t).strip() for t in data.get("tips") or [] if str(t).strip()][:8]
-    return {"summary": str(data.get("summary") or "").strip(), "weeks": weeks[:12], "tips": tips, "model": get_settings().openrouter_model}, "ai"
+    return {"summary": str(data.get("summary") or "").strip(), "weeks": weeks[:12], "tips": tips, "model": ai.text_model()}, "ai"

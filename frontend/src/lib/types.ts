@@ -33,8 +33,14 @@ export interface User {
 // GET /api/ai/status -> AIStatus
 export interface AIStatus {
   configured: boolean;
+  /** Name of the service or program that answers. */
+  provider?: string;
+  /** The model runs on a computer of the site's owner, not on the internet. */
+  local?: boolean;
   text_model: string;
+  /** Empty when recordings are not recognised; `audio_error` says why. */
   audio_model: string;
+  audio_error?: string | null;
   error: string | null;
 }
 

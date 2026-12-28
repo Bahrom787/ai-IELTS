@@ -202,8 +202,6 @@ async def evaluate_writing(task: dict, title: str, module: str, text: str, *, us
             except (TypeError, ValueError):
                 continue
     improved = str(raw.get("improved_paragraph") or "").strip() or None
-    from ..config import get_settings
-
     return {
         "type": "writing",
         "overall_band": _overall(criteria),
@@ -221,7 +219,7 @@ async def evaluate_writing(task: dict, title: str, module: str, text: str, *, us
         "improved_paragraph": improved,
         "stats": stats,
         "under_length": stats["word_count"] < min_words,
-        "model": get_settings().openrouter_model,
+        "model": ai.text_model(),
         "disclaimer": DISCLAIMER_AI,
     }
 
@@ -239,8 +237,6 @@ def speaking_questions(topic: dict) -> dict[tuple[int, int], str]:
 
 
 async def evaluate_speaking(topic: dict, responses: list[dict], *, user_id: uuid.UUID, native_language: str | None) -> dict:
-    from ..config import get_settings
-
     responses = sorted(responses, key=lambda r: (r["part"], r["question_index"]))
     all_text = " ".join(r["transcript"] for r in responses)
     total_seconds = sum(float(r.get("duration_seconds") or 0) for r in responses)
@@ -310,6 +306,6 @@ async def evaluate_speaking(topic: dict, responses: list[dict], *, user_id: uuid
         "recommendations": _str_list(raw.get("recommendations")),
         "stats": stats,
         "limitations": SPEAKING_LIMITATIONS,
-        "model": get_settings().openrouter_model,
+        "model": ai.text_model(),
         "disclaimer": DISCLAIMER_AI,
     }
